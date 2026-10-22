@@ -12,13 +12,6 @@
         <module name="game-finder" />
         <module name="services" />
       </profile>
-      <profile name="Gradle Imported" enabled="true">
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.40/398c6d2d7c42c96b65e78d2ddc9be0058c163453/lombok-1.18.40.jar" />
-        </processorPath>
-        <module name="recipeplan.main" />
-      </profile>
       <profile name="Annotation profile for heroes" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
@@ -57,16 +50,29 @@
         <module name="cervejaria" />
         <module name="termo" />
       </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.42/8365263844ebb62398e0dc33057ba10ba472d3b8/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="agendamento-ia.main" />
+      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="br.com.fiap.validator-service.main" target="17" />
       <module name="br.com.fiap.validator-service.test" target="17" />
       <module name="cripto.main" target="17" />
       <module name="cripto.test" target="17" />
+      <module name="recipeplan" target="17" />
+      <module name="recipeplan.main" target="17" />
+      <module name="recipeplan.test" target="17" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="agendamento-ia" options="-parameters" />
+      <module name="agendamento-ia.main" options="-parameters" />
+      <module name="agendamento-ia.test" options="-parameters" />
       <module name="board-vault" options="-parameters" />
       <module name="board-vault.main" options="-parameters" />
       <module name="board-vault.test" options="-parameters" />
@@ -116,9 +122,9 @@
       <module name="projeto-anime 1" options="-parameters" />
       <module name="projeto-anime 2" options="-parameters" />
       <module name="projeto-anime 3" options="-parameters" />
-      <module name="recipeplan" options="-parameters" />
-      <module name="recipeplan.main" options="-parameters" />
-      <module name="recipeplan.test" options="-parameters" />
+      <module name="recipe-plan" options="-parameters" />
+      <module name="recipe-plan.main" options="-parameters" />
+      <module name="recipe-plan.test" options="-parameters" />
       <module name="service-descover" options="-parameters" />
       <module name="service-descover.main" options="-parameters" />
       <module name="service-descover.test" options="-parameters" />
@@ -126,6 +132,9 @@
       <module name="spy" options="-parameters" />
       <module name="spy.main" options="-parameters" />
       <module name="spy.test" options="-parameters" />
+      <module name="suporte-pg" options="-parameters" />
+      <module name="suporte-pg.main" options="-parameters" />
+      <module name="suporte-pg.test" options="-parameters" />
       <module name="termo" options="-parameters" />
       <module name="ticket-service" options="-parameters" />
       <module name="ticket-service.main" options="-parameters" />

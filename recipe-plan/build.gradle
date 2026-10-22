@@ -7,7 +7,7 @@ plugins {
 
 group = 'br.com.fiap'
 version = '0.0.1-SNAPSHOT'
-description = 'recipeplan'
+description = 'recipe-plan'
 
 java {
     toolchain {

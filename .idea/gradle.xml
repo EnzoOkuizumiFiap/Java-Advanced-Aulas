@@ -4,6 +4,14 @@
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/agendamento-ia" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/agendamento-ia" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$/board-vault" />
         <option name="modules">
           <set>
@@ -120,6 +128,14 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$/spy" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/suporte-pg" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/suporte-pg" />
           </set>
         </option>
       </GradleProjectSettings>

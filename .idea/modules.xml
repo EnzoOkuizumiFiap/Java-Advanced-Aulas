@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Java-Advanced-Aulas.iml" filepath="$PROJECT_DIR$/.idea/Java-Advanced-Aulas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/agendamento-ia.main.iml" filepath="$PROJECT_DIR$/.idea/modules/agendamento-ia.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/board-vault.main.iml" filepath="$PROJECT_DIR$/.idea/modules/board-vault.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/board-vault.test.iml" filepath="$PROJECT_DIR$/.idea/modules/board-vault.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/car-sale.main.iml" filepath="$PROJECT_DIR$/.idea/modules/car-sale.main.iml" />
@@ -15,7 +16,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/mypass.main.iml" filepath="$PROJECT_DIR$/.idea/modules/mypass.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/mypass.test.iml" filepath="$PROJECT_DIR$/.idea/modules/mypass.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/navi.main.iml" filepath="$PROJECT_DIR$/.idea/modules/navi.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/recipeplan.main.iml" filepath="$PROJECT_DIR$/.idea/modules/recipeplan.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/recipe-plan.main.iml" filepath="$PROJECT_DIR$/.idea/modules/recipe-plan.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/spy.main.iml" filepath="$PROJECT_DIR$/.idea/modules/spy.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/ticket-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/ticket-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/validator-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/validator-service.main.iml" />
