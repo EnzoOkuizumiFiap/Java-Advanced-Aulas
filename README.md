@@ -1,11 +1,13 @@
 # ☕ Java Advanced — Aulas & Projetos (3º / 4º Semestre - FIAP)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17" />
+  <img src="https://img.shields.io/badge/Java-17%20%7C%2025-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-3.x_/_4.x-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_AI-LLM_%7C_RAG_%7C_Tools-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring AI" />
   <img src="https://img.shields.io/badge/Spring_Cloud-Netflix_Eureka-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Cloud" />
-  <img src="https://img.shields.io/badge/Build-Maven_%7C_Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Build Tools" />
-  <img src="https://img.shields.io/badge/Database-PostgreSQL_%7C_H2_%7C_Flyway-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Databases" />
+  <img src="https://img.shields.io/badge/Messaging-RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/Database-PostgreSQL_%7C_PGVector_%7C_Flyway-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Databases" />
+  <img src="https://img.shields.io/badge/Frontend-Vaadin_24%20%7C%2025-00B4F0?style=for-the-badge&logo=vaadin&logoColor=white" alt="Vaadin" />
   <img src="https://img.shields.io/badge/Security-OAuth2_%7C_JWT_RSA_%7C_BCrypt-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="Security" />
   <img src="https://img.shields.io/badge/Testing-k6_Load_Testing-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6 Testing" />
   <img src="https://img.shields.io/badge/Institution-FIAP-ED145B?style=for-the-badge" alt="FIAP" />
@@ -16,16 +18,31 @@ Repositório central de estudos, exercícios, checkpoints e arquiteturas desenvo
 A trilha cobre uma jornada de amadurecimento técnico completa:
 - **3º Semestre (Aulas 01 a 25):** Consolidação de **POO com JavaFX desktop**, transição para **APIs RESTful com Spring Boot**, **Mapeamento Objeto-Relacional (JPA/Hibernate)**, **DTOs & Injeção por Construtor**, **Validações customizadas complexas com Bean Validation**, **Arquitetura Orientada a Domínio (Package by Feature)**, **HATEOAS (Nível 3 de Richardson)**, **Cache com Spring Cache** e **Documentação/Observabilidade (Swagger OpenAPI & Actuator)**, integrando os **Checkpoints 01, 02 e 03 do Projeto Animes**.
 
-- **4º Semestre (Aulas 26 a 36):** Migração para **Gradle (Groovy DSL)** e **Spring Boot 4.x**, **Segurança corporativa Stateless com Spring Security e JWT assinado por chaves assimétricas RSA**, **Controle de Acesso RBAC (Role-Based Access Control) & Hash com BCrypt**, **Migrações de banco em produção com Flyway e Docker (PostgreSQL)**, **Clientes HTTP declarativos modernos (`@HttpExchange`)**, culminando em uma **Arquitetura de Microsserviços Distribuídos com Service Discovery (Eureka), Balanceamento de Carga Client-Side, Prevenção de Race Conditions com Locks Pessimistas no Banco de Dados e Resiliência com Retry, Exponential Backoff e Jitter**.
+- **4º Semestre (Aulas 26 a 45):** Migração para **Gradle (Groovy DSL)** e **Spring Boot 4.x**, **Segurança corporativa Stateless com Spring Security e JWT assinado por chaves assimétricas RSA**, **Controle de Acesso RBAC (Role-Based Access Control) & Hash com BCrypt**, **Migrações de banco em produção com Flyway e Docker (PostgreSQL)**, **Clientes HTTP declarativos modernos (`@HttpExchange`)**, **Microsserviços com Service Discovery (Eureka), Balanceamento de Carga Client-Side, Prevenção de Race Conditions com Locks Pessimistas e Resiliência com Retry/Backoff/Jitter**, evoluindo para **Mensageria Assíncrona de Alto Throughput com RabbitMQ (Buffer em Memória & Batch Flush Agendado)** e consagrando o semestre com o ecossistema de **Inteligência Artificial Generativa com Spring AI, Modelos OpenAI & Google Gemini, Streaming Reativo com Flux, Memória Conversacional, Structured Outputs, Tool Calling / Function Calling autônomo, Bancos Vetoriais com PGVector no PostgreSQL e RAG (Retrieval-Augmented Generation) Multimodal com interfaces ricas em Vaadin**.
 
 ---
 
 ## 🗺️ Trilha Evolutiva dos Semestres
 
 ```
-========================================================================================
-📅 4º SEMESTRE (Ago/2026 – Set/2026): SEGURANÇA STATELESS, DEVOPS & MICROSSERVIÇOS
-========================================================================================
+====================================================================================================
+📅 4º SEMESTRE (Ago/2026 – Nov/2026): SEGURANÇA, MICROSSERVIÇOS, MENSAGERIA & SPRING AI / RAG
+====================================================================================================
+[Aula 44-45] SPRING AI AVANÇADO, RAG & PGVECTOR (Suporte PG, Agendamento IA):
+              Retrieval-Augmented Generation, Embeddings Vetoriais no PostgreSQL (PGVector via Docker),
+              TokenTextSplitter, PDF Document Readers, Chat Multimodal (Texto + Imagem), Tool Calling & Calendário Vaadin
+     ▲
+     │
+[Aula 40-43] IA GENERATIVA, TOOL CALLING & VAADIN (Chat, Navi, Trip Canvas, Recipe Plan):
+              ChatClient, OpenAI & Google Gemini, Streaming Reativo com Flux, Memória Conversacional,
+              Tool Calling com @Tool/@ToolParam, Structured Output (.entity) e UIs Reativas com Vaadin
+     ▲
+     │
+[Aula 38-39] MENSAGERIA ASSÍNCRONA COM RABBITMQ & MICROSSERVIÇOS HÍBRIDOS (Paredão, Space Mining):
+              RabbitMQ (Exchanges, Queues, Bindings), Buffer em Memória com Flush Agendado (@Scheduled),
+              Eureka Service Discovery + RestTemplate @LoadBalanced + Retry com Backoff & Jitter + AMQP
+     ▲
+     │
 [Aula 35-36] MICROSSERVIÇOS & RESILIÊNCIA CRÍTICA (Ticket System):
               Eureka Service Discovery, RestTemplate @LoadBalanced, Testes de Concorrência com k6,
               Locks Pessimistas contra Race Conditions, Retry com Exponential Backoff & Jitter
@@ -38,9 +55,9 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 [Aula 26-31] Spring Security 6+ & Gradle: Chain of Responsibility, JWT Assimétrico RSA, RBAC & BCrypt
               (Spy Agency, MyPass, FIAP Movies Auth, Car Sale)
 
-========================================================================================
+====================================================================================================
 📅 3º SEMESTRE (Fev/2026 – Jun/2026): FUNDAMENTOS, REST, ARQUITETURA & ALTA MATURIDADE
-========================================================================================
+====================================================================================================
 [Aula 25]    PROJETO ANIMES (3 de 3 - Checkpoint 03): Síntese com HATEOAS, Cache, Actuator & OpenAPI
      ▲
      │
@@ -68,10 +85,18 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 
 ## 📋 Índice Geral dos Projetos (Do Mais Recente ao Inicial)
 
-### 📅 4º Semestre — Segurança, DevOps & Microsserviços (Aulas 26 a 36)
+### 📅 4º Semestre — Microsserviços, Mensageria, DevOps & Spring AI (Aulas 26 a 45)
 
 | # | Projeto | Aulas | Foco Principal | Build | Pasta |
 |:---:|---|:---:|---|:---:|:---:|
+| **31** | [Agendamento com IA](#projeto-31) *(Clímax IA)* | Aula 45 | RAG com PGVector, Tool Calling Autônomo, Memória & Calendário Vaadin | Gradle | [`/agendamento-ia`](./agendamento-ia) |
+| **30** | [Suporte PG](#projeto-30) | Aula 44 | Ingestão Vetorial de PDF, PostgreSQL com PGVector & Chat Multimodal (Texto + Imagem) | Gradle | [`/suporte-pg`](./suporte-pg) |
+| **29** | [Recipe Plan](#projeto-29) | Aula 43 | Structured Output (`.entity`), Prompt de Chef, Validação Culinária & Vaadin | Gradle | [`/recipe-plan`](./recipe-plan) |
+| **28** | [Trip Canvas](#projeto-28) | Aula 42 | Tool Calling com `@Tool`, Roteiros Estruturados, Agendamento & Memória | Gradle | [`/trip-canvas`](./trip-canvas) |
+| **27** | [Navi](#projeto-27) | Aula 41 | Tradução de estilos com Google Gemini (`gemini-3.5-flash-lite`), SplitLayout & Vaadin | Gradle | [`/navi`](./navi) |
+| **26** | [Chat Ciências](#projeto-26) *(Marco IA)* | Aula 40 | Spring AI com OpenAI (`gpt-4o-mini`), Streaming Reativo com `Flux`, Advisors & Vaadin | Gradle | [`/chat`](./chat) |
+| **25** | [Space Mining](#projeto-25) *(Microsserviços)* | Aula 39 | Eureka, HTTP `@LoadBalanced`, Resiliência com Retry/Backoff/Jitter & RabbitMQ | Gradle | [`/space-mining`](./space-mining) |
+| **24** | [Paredão BBB](#projeto-24) *(Mensageria)* | Aula 38 | Mensageria assíncrona RabbitMQ, Buffer em memória (`ConcurrentHashMap`) & Flush agendado | Gradle | [`/paredao`](./paredao) |
 | **23** | [Ticket System (Microsserviços)](#projeto-23) | Aulas 35-36 | Eureka, Load Balancing, Pessimistic Lock, Resiliência & k6 | Gradle | [`/ticket-system`](./ticket-system) |
 | **22** | [Board Vault](#projeto-22) | Aula 34 | Catálogo de jogos de tabuleiro, versionamento DDL com Flyway | Gradle | [`/board-vault`](./board-vault) |
 | **21** | [Cripto Planner](#projeto-21) *(Evolução)* | Aula 33 | Consumo declarativo de APIs Cripto com REST Client *(Evolução do Proj 20)* | Gradle | [`/cripto-planner`](./cripto-planner) |
@@ -106,6 +131,428 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 ---
 
 ## 🔍 Detalhamento dos Projetos (Ordem Decrescente)
+
+---
+
+<a id="projeto-31"></a>
+### Projeto 31 — Agendamento com IA (RAG, Tool Calling & Calendário Vaadin)
+> **Aulas:** Aula 45 (4º Semestre) | **Pasta:** [`/agendamento-ia`](./agendamento-ia) | **Build:** Gradle  
+> 🔗 *Conexão de Continuidade: O clímax e síntese máxima da trilha de Inteligência Artificial do 4º Semestre! Unifica o padrão de Tool Calling introduzido no [Projeto 28 (Trip Canvas)](#projeto-28) com a arquitetura RAG e o banco de dados vetorial PGVector explorados no [Projeto 30 (Suporte PG)](#projeto-30).*
+
+#### 📖 O que foi feito
+**O ápice da engenharia com Spring AI no semestre!** Um assistente virtual inteligente e proativo para agendamento de serviços de salão de beleza via chat web em tempo real.
+O agente não apenas tira dúvidas conceituais e operacionais baseando-se nas regras de negócio da empresa indexadas a partir de um documento PDF (`doc/regras.pdf`) em um **banco de dados vetorial PostgreSQL com PGVector**, como também tem autorização e autonomia para **executar ações reais no sistema via Tool Calling (Function Calling)**: criar agendamentos, remarcar horários, cancelar e concluir atendimentos, com tudo refletido visualmente em tempo real em um componente interativo de **Calendário** desenvolvido em **Vaadin**.
+
+O ecossistema conta com:
+1. **Pipeline RAG**: Ingestão de `doc/regras.pdf` no startup (`InjestionService` com `@PostConstruct`), gerando chunks via `TokenTextSplitter` e persistindo os vetores semânticos no `PgVectorStore`.
+2. **Suíte de Ferramentas (`AppointmentTool`)**: Ferramentas declarativas com `@Tool` e `@ToolParam` para manipulação de agendamentos (`scheduleAppointment`, `completeAppointment`, `cancelAppointment`, `rescheduleAppointment`, `listAppointments`).
+3. **Memória de Conversação**: Histórico de até 20 interações retido através de `MessageWindowChatMemory` e `MessageChatMemoryAdvisor`.
+4. **Interface Gráfica Integrada**: Interface completa com abas de navegação (`MainLayout`, `HomeView`, `ChatView`) e exibição dos agendamentos em grade de calendário (`Calendar.java`).
+
+#### 💬 Bastidores dos Commits & Código
+- `ab1f8e0`: *Aula 45 Projeto Agendamento por IA RAG* — Entrega triunfal consolidando RAG e Tool Calling em uma única solução corporativa.
+- **Normalização temporal defensiva implementada no `AppointmentTool.java`:**
+  O assistente virtual frequentemente recebia comandos com datas sem o ano ou com anos passados. Foi implementada uma lógica de normalização inteligente:
+  ```java
+  private String normalizeYear(String dateStr) {
+      if (dateStr == null || dateStr.isBlank()) return dateStr;
+      try {
+          int currentYear = LocalDate.now().getYear();
+          String[] parts = dateStr.trim().split("/");
+          if (parts.length == 3) {
+              int year = Integer.parseInt(parts[2].trim());
+              if (year < currentYear) {
+                  return String.format("%s/%s/%d", parts[0].trim(), parts[1].trim(), currentYear);
+              }
+          }
+      } catch (Exception ignored) {}
+      return dateStr;
+  }
+  ```
+- **System Prompt no `ChatService.java` com injeção dinâmica de contexto temporal:**
+  > `"Você é um assistente virtual especializado em agendamentos de serviços de salão de beleza... A data atual de hoje é %s. Ao realizar ou consultar agendamentos, considere sempre o ano corrente (%d) quando o cliente não especificar o ano explicitamente."`
+
+#### 📚 Assuntos e Conceitos
+- RAG (Retrieval-Augmented Generation) com base de conhecimento proprietária
+- Leitura e fragmentação de documentos com `PagePdfDocumentReader` e `TokenTextSplitter`
+- Bancos de dados vetoriais com **PGVector** no PostgreSQL real
+- Interceptação e enriquecimento automático de perguntas com `QuestionAnswerAdvisor`
+- Tool Calling / Function Calling com anotações `@Tool` e `@ToolParam`
+- Normalização de dados e tratamento de inputs incompletos em ferramentas de IA
+- Histórico conversacional multi-turn com `MessageWindowChatMemory` e `MessageChatMemoryAdvisor`
+- Interface Web Enterprise com **Vaadin 24**: componentes `Calendar`, `ChatView` e `MainLayout`
+- Persistência híbrida: banco relacional JPA (`AppointmentRepository`) + banco vetorial (`PgVectorStore`)
+
+#### 🛠️ Tecnologias
+- Spring Boot 3.5.7 & Gradle
+- Spring AI 1.0.3 (`spring-ai-starter-model-openai`, `spring-ai-starter-vector-store-pgvector`, `spring-ai-pdf-document-reader`, `spring-ai-advisors-vector-store`)
+- PostgreSQL com PGVector (`pgvector/pgvector:pg16` via Docker Compose)
+- Vaadin 24.9.3 (`vaadin-spring-boot-starter`)
+- Spring Data JPA & H2 In-Memory Database (agendamentos)
+- Lombok
+
+#### 📐 Padrões de Projeto
+- **RAG Pattern (Retrieval-Augmented Generation)**: Busca de similaridade vetorial para contextualização do modelo.
+- **Tool / Function Calling Pattern**: O LLM atua como agente capaz de invocar métodos de negócio com parâmetros tipados.
+- **Conversational Memory Pattern**: Preservação de contexto através de janela deslizante de mensagens.
+- **Repository Pattern & Layered Architecture**.
+
+---
+
+<a id="projeto-30"></a>
+### Projeto 30 — Suporte PG (RAG em PDFs, PGVector & Chat Multimodal)
+> **Aulas:** Aula 44 (4º Semestre) | **Pasta:** [`/suporte-pg`](./suporte-pg) | **Build:** Gradle  
+> 🔗 *Conexão de Continuidade: Introduz a infraestrutura de bancos vetoriais com PGVector e leitura semântica de arquivos PDF, servindo de base arquitetural para o [Projeto 31 (Agendamento com IA)](#projeto-31).*
+
+#### 📖 O que foi feito
+Sistema de suporte técnico corporativo potencializado por **IA Multimodal e RAG (Retrieval-Augmented Generation)**. O projeto realiza a ingestão de um manual/desafio corporativo em formato PDF (`challenge.pdf`), fragmenta o documento em partes semânticas e calcula os embeddings vetoriais, armazenando-os em um container **PostgreSQL com a extensão PGVector**.
+O assistente (`ChatService`) utiliza o `QuestionAnswerAdvisor` para buscar trechos correlatos e responder prontamente às dúvidas do usuário, além de suportar entradas **multimodais** combinando perguntas textuais com arquivos de **imagem (PNG)**.
+
+#### 💬 Bastidores dos Commits & Código
+- `049d194`: *Aula 44 Projeto suporte-pg Tool Calling* — Marca o aprendizado prático de bancos de dados vetoriais, ingestão documental e integração multimodal.
+- **Envio simultâneo de texto e imagem no `ChatService.java`:**
+  ```java
+  public String sendMessageToAI(String message) {
+      var image = new ClassPathResource("docs/img.png");
+      return chatClient.prompt()
+              .user(u -> u
+                      .text(message)
+                      .media(MimeTypeUtils.IMAGE_PNG, image)
+              )
+              .call()
+              .content();
+  }
+  ```
+
+#### 📚 Assuntos e Conceitos
+- Configuração de banco de dados vetorial com imagem Docker `pgvector/pgvector:pg16`
+- Integração nativa do Spring Boot com Docker Compose (`spring-boot-docker-compose`)
+- Pipeline de ingestão: `ParagraphPdfDocumentReader` e divisão por tokens com `TokenTextSplitter`
+- Indexação e busca por similaridade vetorial via `PgVectorStore`
+- Injeção de contexto documental em tempo de execução com `QuestionAnswerAdvisor`
+- Processamento Multimodal: enriquecimento de prompts com mídias gráficas (`MimeTypeUtils.IMAGE_PNG`)
+- Interface de chat web interativa construída com Vaadin 25
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle
+- Spring AI 2.0.1 (`spring-ai-starter-model-openai`, `spring-ai-starter-vector-store-pgvector`, `spring-ai-pdf-document-reader`, `spring-ai-vector-store-advisor`)
+- PostgreSQL com PGVector (`pgvector/pgvector:pg16`)
+- Vaadin 25.3.3 (`vaadin-spring-boot-starter`)
+- Java 25 & Docker Compose
+
+#### 📐 Padrões de Projeto
+- **Vector Ingestion Pipeline (Reader ➔ Splitter ➔ VectorStore)**: Processo padronizado de ETL para bases vetoriais.
+- **RAG Pattern (Retrieval-Augmented Generation)**: Blindagem contra alucinações fundamentada em documentação oficial.
+- **Multimodal Prompting Pattern**: Interação conjunta de linguagem natural e visão computacional.
+
+---
+
+<a id="projeto-29"></a>
+### Projeto 29 — Recipe Plan (Structured Output & Chef Prompt)
+> **Aulas:** Aula 43 (4º Semestre) | **Pasta:** [`/recipe-plan`](./recipe-plan) | **Build:** Gradle
+
+#### 📖 O que foi feito
+Gerador e planejador gastronômico inteligente com interface gráfica web em Vaadin. O grande foco deste projeto é a extração de **Structured Outputs (Saídas Estruturadas)** via Spring AI: a IA não devolve mero texto livre, mas sim instâncias estruturadas de objetos Java tipados (`Recipe.class` contendo uma coleção de `Ingredient`) utilizando o método `.entity(Recipe.class)`.
+O serviço conta com um System Prompt altamente refinado (papel de Chef experiente) com regras anti-alucinação estritas para recusar termos não comestíveis e estruturar cada ingrediente com suas respectivas quantidades numéricas ou fracionadas e unidades de medida métricas.
+
+#### 💬 Bastidores dos Commits & Código
+- `4c449f2`: *Aula 43 Projeto recipe plan*
+- **Engenharia de Prompt para validação de domínio culinário no `RecipeService.java`:**
+  > *"Se o termo solicitado for um nome de pessoa, objeto, palavra aleatória ou qualquer coisa que NÃO seja comida: name: 'Prato não encontrado', description: 'O termo informado não corresponde a um alimento ou prato culinário.', ingredients: lista vazia [], instructions: 'Por favor, digite o nome de uma comida ou receita válida...'"*
+- **Tratamento defensivo contra nulos na View:**
+  ```java
+  if (recipe != null && recipe.getIngredients() == null) {
+      recipe.setIngredients(new ArrayList<>());
+  }
+  ```
+
+#### 📚 Assuntos e Conceitos
+- Mapeamento determinístico de respostas da IA para POJOs/Records (`.entity(Recipe.class)`)
+- Modelagem de domínio culinário: `Recipe` (nome, descrição, modo de preparo) e `Ingredient` (nome, quantidade, unidade)
+- Engenharia de Prompts com validação semântica e tratamento de inputs inválidos
+- Renderização reativa de receitas e cartões de ingredientes com Vaadin (`HomeView`, `RecipeView`)
+
+#### 🛠️ Tecnologias
+- Spring Boot 3.5.6 & Gradle
+- Spring AI 1.0.3 (`spring-ai-starter-model-openai`)
+- Vaadin 24.9.3 (`vaadin-spring-boot-starter`)
+- Lombok & Java 17
+
+#### 📐 Padrões de Projeto
+- **Structured Output / Entity Extraction Pattern**: Garantia de tipagem estrita na fronteira entre o modelo generativo e o código Java.
+- **Defensive Null-Safety Pattern**: Prevenção de quebras em componentes visuais.
+
+---
+
+<a id="projeto-28"></a>
+### Projeto 28 — Trip Canvas (Tool Calling, Roteiros & Vaadin)
+> **Aulas:** Aula 42 (4º Semestre) | **Pasta:** [`/trip-canvas`](./trip-canvas) | **Build:** Gradle  
+> 🔗 *Conexão de Continuidade: Introduz a capacidade de **Tool Calling (Function Calling)** com anotações `@Tool`, conceito chave reaplicado e expandido no [Projeto 31 (Agendamento com IA)](#projeto-31).*
+
+#### 📖 O que foi feito
+Plataforma inteligente de auxílio ao turismo e planejamento de viagens com interface web em Vaadin. O projeto une duas vertentes inovadoras do Spring AI:
+1. **Planejador de Roteiros com Validação de Schema**: Gera itinerários de até 5 atividades para qualquer destino com categorias pré-definidas (`MUSEUM`, `PARK`, `RESTAURANT`, `SHOPPING`, `HOTEL`, `NATURE`), convertendo a resposta em `List<Activity>` com validação de esquema (`EntityParamSpec::validateSchema`).
+2. **Assistente de Reservas com Tool Calling**: Um chat interativo onde o modelo tem acesso a métodos reais de negócio via anotações `@Tool`: ele consulta o catálogo de restaurantes no banco relacional (`RestaurantTools.getRestaurants`) e efetua reservas em tempo real (`ReservationTool.makeReservation`), mantendo o histórico de conversação por sessão (`VaadinSession`).
+
+#### 💬 Bastidores dos Commits & Código
+- `19925c1`: *Aula 42 Projeto Trip Canvas, Tool Calling, Vaadin, /Chat com conversação IA e tripcanvas recomendações*
+- **Geração tipada com validação de schema JSON no `TripService.java`:**
+  ```java
+  public List<Activity> generateTripPlan(String destination) {
+      return chatClient
+              .prompt(promptTemplate.create(Map.of("destination", destination)))
+              .tools(new RestaurantTools(restaurantRepository))
+              .call()
+              .entity(new ParameterizedTypeReference<List<Activity>>() {}, ChatClient.EntityParamSpec::validateSchema);
+  }
+  ```
+- **Ferramenta de reserva declarada com `@Tool` no `ReservationTool.java`:**
+  ```java
+  @Tool(name = "makeReservation", description = "Faz uma reserva em um restaurante")
+  public Reservation makeReservation(
+          @ToolParam(description = "Nome do cliente") String customerName,
+          @ToolParam(description = "Nome do restaurante") String restaurantName,
+          @ToolParam(description = "Data e hora") LocalDateTime dateTime,
+          @ToolParam(description = "Número de pessoas") int numberOfPeople
+  )
+  ```
+
+#### 📚 Assuntos e Conceitos
+- Function Calling / Tool Calling com `@Tool` e `@ToolParam`
+- Validação estrita de esquema em saídas com coleções tipadas (`ParameterizedTypeReference`)
+- Chat conversacional com histórico contextual mantido por sessão de usuário (`VaadinSession` + `MessageWindowChatMemory`)
+- Navegação multi-telas em Vaadin (`HomeView`, `ActivityView`, `ChatView`)
+- Persistência com Spring Data JPA e banco H2
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle
+- Spring AI 2.0.1 (`spring-ai-starter-model-openai`)
+- Vaadin 25.3.2 (`vaadin-spring-boot-starter`)
+- Spring Data JPA & H2 Database
+- Java 25 & Lombok
+
+#### 📐 Padrões de Projeto
+- **Tool / Function Calling Pattern**: Extensão das capacidades do LLM permitindo interação ativa com o mundo exterior.
+- **Structured Entity Extraction Pattern**.
+- **Session-Scoped Memory Pattern**.
+
+---
+
+<a id="projeto-27"></a>
+### Projeto 27 — Navi (Tradução de Estilos com Google Gemini)
+> **Aulas:** Aula 41 (4º Semestre) | **Pasta:** [`/navi`](./navi) | **Build:** Gradle
+
+#### 📖 O que foi feito
+Tradutor universal de estilos e personas de linguagem. O usuário digita qualquer texto original e seleciona um estilo através do componente personalizado `StyleSelector`; a IA então reescreve a mensagem preservando rigorosamente o sentido original, adaptando o linguajar para estilos marcantes como: *Gíria das ruas*, *Criança de 2 anos*, *Juridiquês*, *Caipira* e *Fausto Silva ("Ô loco, bicho!")*.
+O projeto marca a exploração do ecossistema **Google Gemini (`gemini-3.5-flash-lite`)** através do starter `spring-ai-starter-model-google-genai`, com interface em tela dividida (`SplitLayout`) desenvolvida em Vaadin.
+
+#### 💬 Bastidores dos Commits & Código
+- `03a9500`: *Aula 41 - Projeto Navi, tradução de estilos textuais com IA*
+- **Configuração do modelo Gemini no `NaviService.java`:**
+  ```java
+  private final GoogleGenAiChatOptions.Builder options = GoogleGenAiChatOptions.builder()
+          .model("gemini-3.5-flash-lite")
+          .temperature(1.0);
+  ```
+- **System Prompt rígido e objetivo:**
+  > *"Você é um tradutor de estilos de linguagem... Não explique a tradução. Não adicione comentários. Não altere o significado original do texto. Apenas reescreva o texto no estilo solicitado."*
+
+#### 📚 Assuntos e Conceitos
+- Integração do Spring AI com os modelos generativos da **Google Cloud (Gemini)**
+- Ajuste de parâmetros de criatividade com `GoogleGenAiChatOptions`
+- Prompt Engineering para transferência de estilo textual e preservação semântica
+- Componentes visuais desacoplados no Vaadin (`NaviTextArea`, `StyleSelector`)
+- Telas divididas com `SplitLayout` e proteção de escrita com `setReadOnly(true)`
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle
+- Spring AI 2.0.1 (`spring-ai-starter-model-google-genai`)
+- Google Gemini 3.5 Flash Lite
+- Vaadin 25.3.0
+- Java 25 & Lombok
+
+#### 📐 Padrões de Projeto
+- **Persona-Driven Prompt Pattern**: Ajuste dinâmico de estilo mantendo a invariância do significado original.
+- **Custom UI Component Pattern**.
+
+---
+
+<a id="projeto-26"></a>
+### Projeto 26 — Chat Ciências (Spring AI, Streaming Reativo & Vaadin)
+> **Aulas:** Aula 40 (4º Semestre) | **Pasta:** [`/chat`](./chat) | **Build:** Gradle  
+> 🔗 *Conexão de Continuidade: O marco inicial de toda a jornada de Inteligência Artificial Generativa e Spring AI no 4º Semestre.*
+
+#### 📖 O que foi feito
+**O grande portal de entrada para o mundo do Spring AI!** Criação de um chat conversacional interativo com interface web em Vaadin onde o usuário dialoga com um professor de ciências de IA especializado em ensinar crianças de 10 anos.
+O projeto estabeleceu as fundações do uso corporativo de LLMs no Spring: configuração centralizada com `ChatClient.Builder`, regras comportamentais estritas em System Prompt, **streaming reativo de tokens em tempo real utilizando Project Reactor (`Flux<String>`)**, e memória conversacional baseada em sessão de usuário (`MessageWindowChatMemory`) para garantir que o assistente se lembre das interações passadas.
+
+#### 💬 Bastidores dos Commits & Código
+- `0a052e8`: *Aula 40 - Projeto Chat, utilizando Spring AI, Vaadin (UI Framework), OpenAI API KEY, Chat Service com system prompt, memory, OpenAiChatOptions, utilizando Flux para carregar uma resposta em 'tempo real' da IA*
+- **Streaming reativo com atualização thread-safe da interface em `HomeView.java`:**
+  ```java
+  chatService.sendMessage(userMessage).subscribe(partialResponse -> {
+      getUI().ifPresent(ui -> ui.access(() -> {
+          iaMessageItem.appendText(partialResponse);
+          scroller.scrollToBottom();
+      }));
+  });
+  ```
+- **Parametrização avançada de presença e frequência no `ChatService.java`:**
+  ```java
+  OpenAiChatOptions.builder()
+          .model("gpt-4o-mini")
+          .temperature(1.0)
+          .presencePenalty(1.0)
+          .frequencyPenalty(0.7);
+  ```
+
+#### 📚 Assuntos e Conceitos
+- Primeiros passos com o framework **Spring AI** (`spring-ai-starter-model-openai`)
+- Construção de interfaces web ricas com **Vaadin 25** (`MessageList`, `MessageInput`, `Scroller`)
+- Streaming não bloqueante de respostas com `Flux<String>` (`.stream().content()`)
+- Sincronização assíncrona entre Reactive Streams e UI threads com `ui.access(...)`
+- Interceptação com Advisors: `SimpleLoggerAdvisor` e `MessageChatMemoryAdvisor`
+- Memória conversacional em janela móvel (`MessageWindowChatMemory` com 10 mensagens)
+- Fine-tuning via código de penalidades de presença e repetição no OpenAI
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle
+- Spring AI 2.0.1 (`spring-ai-starter-model-openai`)
+- Project Reactor (Reactive Streams / `Flux`)
+- Vaadin 25.3.0
+- OpenAI GPT-4o-mini & Java 25
+
+#### 📐 Padrões de Projeto
+- **Reactive Streaming Pattern**: Emissão contínua de respostas sem bloqueio de thread.
+- **Advisor Pattern**: Enriquecimento transparente de requisições de IA para logging e memória.
+- **Session-Based Chat Memory Pattern**.
+
+---
+
+<a id="projeto-25"></a>
+### Projeto 25 — Space Mining (Microsserviços, Retry com Jitter & RabbitMQ)
+> **Aulas:** Aula 39 (4º Semestre) | **Pasta:** [`/space-mining`](./space-mining) | **Build:** Gradle Multi-Project  
+> 🔗 *Conexão de Continuidade: A síntese perfeita que combina a arquitetura de microsserviços do [Projeto 23 (Ticket System)](#projeto-23) com o poder da mensageria assíncrona do [Projeto 24 (Paredão BBB)](#projeto-24).*
+
+#### 📖 O que foi feito
+**Uma das arquiteturas distribuídas mais completas e desafiadoras de toda a grade curricular!** Uma rede colaborativa para comando e controle de robôs de mineração espacial, projetada para suportar alta carga e ambientes de rede instáveis.
+O sistema une Service Discovery dinâmico com Eureka, comunicação síncrona balanceada client-side, simulação probabilística de falhas com **engenharia de resiliência via `@Retryable` (3 tentativas, backoff exponencial e jitter)**, e mensageria assíncrona desacoplada de alto throughput com **RabbitMQ** e agregação periódica de dados com buffer em memória.
+
+O ecossistema é formado por 4 serviços:
+1. **`eureka-server`**: Servidor de registro e catálogo de microsserviços Netflix Eureka Server (`@EnableEurekaServer`, porta `8761`).
+2. **`command-service`**: Ponto de entrada REST (`POST /command`) que consome o catálogo do Eureka e envia o comando com `RestTemplate` balanceado (`@LoadBalanced`) para `http://VALIDATOR-SERVICE/validate`.
+3. **`validator-service`**: Valida a sintaxe do comando (`CommandEnum`), simula instabilidade transitória de rede (`Math.random() > 0.5`) e se protege com resiliência distribuída via `@Retryable`. Após validação bem-sucedida, despacha a mensagem na exchange `command-exchange` do **RabbitMQ**.
+4. **`mining-service`**: Consumidor de mensagens (`@RabbitListener(queues = "command-queue")`) que agrega comandos recebidos em um mapa thread-safe (`ConcurrentHashMap.merge`) e persiste periodicamente em lote no banco H2 via rotina agendada (`@Scheduled(fixedDelay = 3000)`).
+
+#### 💬 Bastidores dos Commits & Código
+- `c2b1571`: *Aula 39 - Exercício Space-Mining (AAAAAAAAAAAAAAA, SOU INCOMPETENTE!! DEMOREI 10 HORAS PRA FAZER ESSA PUTARIA... ME QUESTIONO SE REALMENTE SEI JAVA...)* — O desabafo sincero, cômico e histórico mais emblemático do repositório! Mostra a perseverança inabalável do desenvolvedor ao longo de 10 horas seguidas para fazer Eureka, Load Balancer, anotações de Retry e mensageria RabbitMQ funcionarem em perfeita harmonia!
+- **Injeção de caos no `ValidatorPublisher.java`:**
+  ```java
+  if (Math.random() > 0.5) {
+      log.warn("EXPLODIU TUDO!! Falha na validação!!");
+      throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR, "🔴 COMMAND processing failed. Please try again.");
+  }
+  ```
+- **Configuração de Resiliência Distribuída com Jitter:**
+  ```java
+  @Retryable(
+          includes = {ResponseStatusException.class},
+          maxRetries = 3,
+          delay = 500,
+          jitter = 200,
+          multiplier = 2,
+          maxDelay = 5_000
+  )
+  ```
+
+#### 📚 Assuntos e Conceitos
+- Arquitetura de Microsserviços Híbrida: Comunicação síncrona HTTP combinada com mensageria assíncrona AMQP
+- Service Discovery com Spring Cloud Netflix Eureka
+- Client-Side Load Balancing entre nós de serviço
+- Engenharia de Resiliência: anotação `@Retryable`, Exponential Backoff e Jitter
+- Mensageria orientada a tópicos com RabbitMQ: Exchanges, Filas duráveis, Routing Keys e `RabbitTemplate`
+- Padrão Buffer & Batch Flush para proteção de banco de dados sob alta frequência
+- Tarefas agendadas com `@Scheduled(fixedDelay = 3000)` e `@EnableScheduling`
+- Mapeamento relacional com Spring Data JPA
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle Multi-Project
+- Spring Cloud Netflix Eureka Server & Client
+- Spring AMQP / RabbitMQ
+- Spring Resilience (`@Retryable`)
+- Spring Data JPA & H2 Database
+- Lombok
+
+#### 📐 Padrões de Projeto
+- **Hybrid Microservices Architecture (Sync REST + Async Messaging)**.
+- **Service Discovery & Client-Side Load Balancing**.
+- **Retry with Exponential Backoff & Jitter Pattern**.
+- **Memory Buffer / Flush Aggregator Pattern**.
+
+---
+
+<a id="projeto-24"></a>
+### Projeto 24 — Paredão BBB (Mensageria Assíncrona, RabbitMQ & Buffer Flush)
+> **Aulas:** Aula 38 (4º Semestre) | **Pasta:** [`/paredao`](./paredao) | **Build:** Gradle Multi-Project  
+> 🔗 *Conexão de Continuidade: Introduz o ecossistema de mensageria assíncrona com RabbitMQ e o padrão Buffer/Flush, que é reutilizado no [Projeto 25 (Space Mining)](#projeto-25).*
+
+#### 📖 O que foi feito
+Solução de **altíssimo throughput inspirada na votação popular do Paredão do Big Brother Brasil (BBB)**, concebida para receber milhões de votos por minuto sem sobrecarregar ou travar o banco de dados relacional.
+O sistema desacopla a recepção do voto da sua gravação física através de uma arquitetura orientada a eventos com **RabbitMQ**:
+1. **`voting-gateway` (Produtor)**: API reativa de altíssima performance com Spring WebFlux que recebe o voto (`POST /vote/{participanteId}`), responde instantaneamente com `202 Accepted` ao cliente e despacha o identificador assincronamente para a exchange `voting-exchange` via `RabbitTemplate.convertAndSend`.
+2. **`vote-aggregator` (Consumidor & Agregador)**: Escuta a fila `voting-queue` com `@RabbitListener`, acumula os votos em memória utilizando uma estrutura thread-safe (`ConcurrentHashMap<String, Integer>` com `.merge(..., 1, Integer::sum)`) e, a cada 3 segundos (`@Scheduled(fixedDelay = 3000)`), faz o flush consolidado no banco de dados e limpa a memória.
+
+#### 💬 Bastidores dos Commits & Código
+- `065e7cb`: *Aula 38 - Projeto Paredão, Mensageria com RabbitMQ, voting-gateway sendo o Producer e RabbitConfig, vote-aggregator sendo o Consumer (backpressure/buffer) e fazendo o Flush para o Banco de Dados*
+- **Diagrama ASCII desenhado pelo autor na classe `RabbitConfig.java`:**
+  ```
+          PRODUTOR (VoteController)
+             │
+             │ envia mensagem
+             │ routingKey = "voting-key"
+             ▼
+  ┌────────────────────┐
+  │  voting-exchange   │
+  │      Exchange      │
+  └──────────┬─────────┘
+             │
+             │ verifica o Binding
+             │ "voting-key"
+             ▼
+  ┌────────────────────┐
+  │    voting-queue    │
+  │       Queue        │
+  └──────────┬─────────┘
+             │
+             │ mensagem fica armazenada
+             │ até ser consumida
+             ▼
+          CONSUMIDOR
+  ```
+- **Diagrama de arquitetura incluído na raiz:** `Explicação RabbitMQ.png`.
+
+#### 📚 Assuntos e Conceitos
+- Arquitetura Orientada a Eventos (EDA - Event-Driven Architecture)
+- Mensageria corporativa com RabbitMQ: Exchanges (`TopicExchange`), Filas duráveis (`Queue`), Roteamento (`Binding`, `Routing Key`)
+- Endpoints não bloqueantes com HTTP `202 Accepted` via Spring WebFlux
+- Concorrência e thread-safety em Java: `ConcurrentHashMap.merge(...)` para soma atômica
+- Padrão Buffer & Batch Flush: conversão de milhares de `INSERT` individuais em operações consolidadas periódicas
+- Agendamento de rotinas em segundo plano com `@Scheduled(fixedDelay = 3000)` e `@EnableScheduling`
+- Containerização de RabbitMQ 4 com interface gráfica via Docker Compose (`rabbitmq:4-management`)
+
+#### 🛠️ Tecnologias
+- Spring Boot 4.1.1 & Gradle Multi-Project
+- Spring AMQP (`spring-boot-starter-amqp`)
+- Spring WebFlux (no gateway produtor)
+- Spring WebMVC & Spring Data JPA (no agregador consumidor)
+- RabbitMQ 4 Management (Docker)
+- H2 Database & H2 Console
+
+#### 📐 Padrões de Projeto
+- **Producer-Consumer Pattern**: Desacoplamento temporal e estrutural entre a emissão do evento e seu processamento.
+- **Event-Driven Architecture (EDA)**.
+- **Write-Behind / Buffer & Batch Flush Pattern**: Alívio drástico de I/O de persistência em picos de tráfego.
+- **Competing Consumers Pattern**.
 
 ---
 
@@ -815,14 +1262,17 @@ Aplicação Desktop desenvolvida em JavaFX recriando o clássico jogo de cartas 
 ## 🚀 Como Executar os Projetos
 
 ### Pré-requisitos
-- **Java JDK 17** ou superior instalado e configurado no `PATH`.
-- **Docker & Docker Compose** (necessário para os projetos com PostgreSQL: `weather-planner` e `board-vault`).
+- **Java JDK 17** ou superior instalado e configurado no `PATH` (alguns projetos modernos do 4º semestre utilizam a toolchain do Java 25).
+- **Docker & Docker Compose** (necessário para os projetos com PostgreSQL, PGVector e RabbitMQ).
+- **Chaves de API para Spring AI**:
+  - `OPENAI_API_KEY`: Necessária para os projetos `chat`, `trip-canvas`, `recipe-plan`, `suporte-pg` e `agendamento-ia`.
+  - `GOOGLE_GENAI_API_KEY`: Necessária para o projeto `navi`.
 - **k6** (necessário para executar o teste de corrida do `ticket-system` — instalar via `winget install k6` no Windows ou `brew install k6` no macOS).
 
 ---
 
 ### 1. Projetos com Gradle (`build.gradle`) — Padrão do 4º Semestre
-Para executar qualquer projeto baseado em Gradle (ex: `ticket-system`, `board-vault`, `cripto-planner`, `weather-planner`, `car-sale`, `fiap-movies`, `mypass`, `spy`):
+Para executar qualquer projeto individual baseado em Gradle (ex: `agendamento-ia`, `suporte-pg`, `recipe-plan`, `trip-canvas`, `navi`, `chat`, `board-vault`, `cripto-planner`, `weather-planner`, `car-sale`, `fiap-movies`, `mypass`, `spy`):
 ```bash
 cd "nome-do-projeto"
 
@@ -852,7 +1302,9 @@ cd vinteeum
 
 ---
 
-### 3. Projetos com Banco PostgreSQL e Flyway (`weather-planner` / `board-vault`)
+### 3. Infraestrutura com Docker (PostgreSQL, RabbitMQ & PGVector)
+
+#### A. PostgreSQL Tradicional com Flyway (`weather-planner` / `board-vault`)
 Suba o banco PostgreSQL via Docker antes de rodar a aplicação para que as migrações do Flyway sejam executadas automaticamente:
 ```bash
 # Subir PostgreSQL via Docker na porta padrão 5432
@@ -861,6 +1313,20 @@ docker run --name postgres-fiap -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=p
 # Em seguida, execute a aplicação desejada
 cd weather-planner
 ./gradlew bootRun
+```
+
+#### B. RabbitMQ 4 com Painel Web (`paredao` / `space-mining`)
+Inicie o broker RabbitMQ com dashboard de gerenciamento:
+```bash
+docker run --name rabbitmq-fiap -p 5672:5672 -p 15672:15672 -e RABBITMQ_DEFAULT_USER=myuser -e RABBITMQ_DEFAULT_PASS=secret -d rabbitmq:4-management
+```
+> O painel web de administração do RabbitMQ fica disponível em `http://localhost:15672` (Usuário: `myuser`, Senha: `secret`).
+
+#### C. Banco Vetorial PostgreSQL com PGVector (`suporte-pg` / `agendamento-ia`)
+Ambos os projetos incluem arquivos `compose.yaml` com integração nativa com o Spring Boot via `spring-boot-docker-compose`, mas também podem ser iniciados manualmente:
+```bash
+# Subir container com extensão PGVector
+docker run --name pgvector-fiap -p 5432:5432 -e POSTGRES_DB=suporte -e POSTGRES_USER=suporte -e POSTGRES_PASSWORD=suporte -d pgvector/pgvector:pg16
 ```
 
 ---
@@ -890,6 +1356,76 @@ k6 run purchase-race-test.js
 
 ---
 
+### 5. Executando a Arquitetura Orientada a Eventos (`paredao`)
+Certifique-se de que o **RabbitMQ** está rodando, abra 2 terminais e inicie os componentes:
+
+```bash
+# Terminal 1 — Inicie o Voting Gateway (Produtor WebFlux)
+cd paredao/voting-gateway
+./gradlew bootRun
+
+# Terminal 2 — Inicie o Vote Aggregator (Consumidor & Buffer Flush)
+cd paredao/vote-aggregator
+./gradlew bootRun
+```
+
+Envie votos em alta frequência disparando requisições HTTP:
+```bash
+curl -X POST http://localhost:8080/vote/participante1
+curl -X POST http://localhost:8080/vote/participante2
+```
+
+---
+
+### 6. Executando o Cluster Híbrido de Microsserviços & Mensageria (`space-mining`)
+Com o **RabbitMQ** ativo, abra 4 terminais e inicie os serviços na ordem recomendada:
+
+```bash
+# Terminal 1 — Eureka Service Discovery (Porta 8761)
+cd space-mining/eureka-server
+./gradlew bootRun
+
+# Terminal 2 — Validator Service (Validação, Retry com Jitter & Rabbit Publisher)
+cd space-mining/validator-service
+./gradlew bootRun
+
+# Terminal 3 — Mining Service (Consumidor Rabbit & Agregador H2)
+cd space-mining/mining-service
+./gradlew bootRun
+
+# Terminal 4 — Command Service (Ponto de Entrada REST)
+cd space-mining/command-service
+./gradlew bootRun
+```
+
+Envie comandos de mineração para o robô:
+```bash
+curl -X POST http://localhost:8080/command -H "Content-Type: application/json" -d "{\"command\": \"DIG\"}"
+```
+
+---
+
+### 7. Executando as Aplicações com Spring AI & Vaadin
+Defina as variáveis de ambiente com as suas respectivas chaves de API antes de executar:
+
+```bash
+# No Windows PowerShell
+$env:OPENAI_API_KEY="sua-chave-aqui"
+$env:GOOGLE_GENAI_API_KEY="sua-chave-gemini-aqui"
+
+# No Windows CMD
+set OPENAI_API_KEY=sua-chave-aqui
+set GOOGLE_GENAI_API_KEY=sua-chave-gemini-aqui
+```
+
+Em seguida, navegue até a pasta do projeto desejado (`chat`, `navi`, `trip-canvas`, `recipe-plan`, `suporte-pg` ou `agendamento-ia`) e execute:
+```bash
+./gradlew bootRun
+```
+Acesse a interface interativa no navegador em `http://localhost:8080`.
+
+---
+
 ## 👨‍💻 Autor
 Desenvolvido por **Enzo Okuizumi** durante as aulas de **Java Advanced** nos **3º e 4º semestres da FIAP**.  
-Repositório mantido com compromisso com as melhores práticas de Engenharia de Software, Arquitetura Corporativa e Microsserviços!
+Repositório mantido com compromisso com as melhores práticas de Engenharia de Software, Arquitetura Corporativa, Microsserviços e Inteligência Artificial!
