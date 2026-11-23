@@ -9,9 +9,9 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>br.com.fiap</groupId>
-    <artifactId>animes</artifactId>
+    <artifactId>projeto-anime-2</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>animes</name>
+    <name>projeto-anime 2</name>
     <description>Projeto sobre site "pirata" de Anime</description>
     <url/>
     <licenses>

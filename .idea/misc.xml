@@ -1,67 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ExternalStorageConfigurationManager" enabled="true" />
-  <component name="FrameworkDetectionExcludesConfiguration">
-    <file type="web" url="file://$PROJECT_DIR$/agendamento-ia" />
-    <file type="web" url="file://$PROJECT_DIR$/board-vault" />
-    <file type="web" url="file://$PROJECT_DIR$/car-sale" />
-    <file type="web" url="file://$PROJECT_DIR$/chat" />
-    <file type="web" url="file://$PROJECT_DIR$/cripto-planner" />
-    <file type="web" url="file://$PROJECT_DIR$/fiap-movies" />
-    <file type="web" url="file://$PROJECT_DIR$/mypass" />
-    <file type="web" url="file://$PROJECT_DIR$/navi" />
-    <file type="web" url="file://$PROJECT_DIR$/paredao/vote-aggregator" />
-    <file type="web" url="file://$PROJECT_DIR$/paredao/voting-gateway" />
-    <file type="web" url="file://$PROJECT_DIR$/recipe-plan" />
-    <file type="web" url="file://$PROJECT_DIR$/space-mining/command-service" />
-    <file type="web" url="file://$PROJECT_DIR$/space-mining/eureka-server" />
-    <file type="web" url="file://$PROJECT_DIR$/space-mining/mining-service" />
-    <file type="web" url="file://$PROJECT_DIR$/space-mining/validator-service" />
-    <file type="web" url="file://$PROJECT_DIR$/spy" />
-    <file type="web" url="file://$PROJECT_DIR$/suporte-pg" />
-    <file type="web" url="file://$PROJECT_DIR$/ticket-system/payment-service" />
-    <file type="web" url="file://$PROJECT_DIR$/ticket-system/service-descover" />
-    <file type="web" url="file://$PROJECT_DIR$/ticket-system/ticket-service" />
-    <file type="web" url="file://$PROJECT_DIR$/weather-planner" />
-  </component>
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/cervejaria/pom.xml" />
-        <option value="$PROJECT_DIR$/character/pom.xml" />
-        <option value="$PROJECT_DIR$/dragons/pom.xml" />
-        <option value="$PROJECT_DIR$/e-commerce/pom.xml" />
-        <option value="$PROJECT_DIR$/expense-tracker/pom.xml" />
-        <option value="$PROJECT_DIR$/game-finder/pom.xml" />
+        <option value="$PROJECT_DIR$/music/pom.xml" />
+        <option value="$PROJECT_DIR$/termo/pom.xml" />
         <option value="$PROJECT_DIR$/heroes/pom.xml" />
         <option value="$PROJECT_DIR$/movies/pom.xml" />
-        <option value="$PROJECT_DIR$/music/pom.xml" />
+        <option value="$PROJECT_DIR$/dragons/pom.xml" />
+        <option value="$PROJECT_DIR$/services/pom.xml" />
+        <option value="$PROJECT_DIR$/vinteeum/pom.xml" />
+        <option value="$PROJECT_DIR$/character/pom.xml" />
+        <option value="$PROJECT_DIR$/cervejaria/pom.xml" />
+        <option value="$PROJECT_DIR$/e-commerce/pom.xml" />
+        <option value="$PROJECT_DIR$/game-finder/pom.xml" />
+        <option value="$PROJECT_DIR$/expense-tracker/pom.xml" />
         <option value="$PROJECT_DIR$/projeto-anime 1/pom.xml" />
         <option value="$PROJECT_DIR$/projeto-anime 2/pom.xml" />
         <option value="$PROJECT_DIR$/projeto-anime 3/pom.xml" />
-        <option value="$PROJECT_DIR$/services/pom.xml" />
-        <option value="$PROJECT_DIR$/termo/pom.xml" />
-        <option value="$PROJECT_DIR$/vinteeum/pom.xml" />
+        <option value="$PROJECT_DIR$/projeto-anime-2/pom.xml" />
+        <option value="$PROJECT_DIR$/projeto-anime-1/pom.xml" />
+        <option value="$PROJECT_DIR$/projeto-anime-3/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
       <set>
-        <option value="$PROJECT_DIR$/projeto-anime/pom.xml" />
+        <option value="$PROJECT_DIR$/projeto-anime 2/pom.xml" />
+        <option value="$PROJECT_DIR$/projeto-anime 3/pom.xml" />
       </set>
     </option>
   </component>
-  <component name="ProjectInspectionProfilesVisibleTreeState">
-    <entry key="Project Default">
-      <profile-state>
-        <selected-state>
-          <State>
-            <id>User defined</id>
-          </State>
-        </selected-state>
-      </profile-state>
-    </entry>
-  </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="corretto-21" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="corretto-25" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>

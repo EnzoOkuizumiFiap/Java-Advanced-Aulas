@@ -112,16 +112,16 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 
 | # | Projeto | Aulas | Foco Principal | Build | Pasta |
 |:---:|---|:---:|---|:---:|:---:|
-| **15** | [Projeto Animes `[3 de 3]`](#projeto-15) | Aula 25 | **Checkpoint 03**: Síntese com Domínio, HATEOAS, Cache, OpenAPI & Actuator | Maven | [`/projeto-anime 3`](./projeto-anime%203) |
+| **15** | [Projeto Animes `[3 de 3]`](#projeto-15) | Aula 25 | **Checkpoint 03**: Síntese com Domínio, HATEOAS, Cache, OpenAPI & Actuator | Maven | [`/projeto-anime 3`](projeto-anime-3) |
 | **14** | [Game Finder](#projeto-14) | Aula 24 | Catálogo de Jogos com links navegáveis HATEOAS & Domínio | Maven | [`/game-finder`](./game-finder) |
 | **13** | [Services](#projeto-13) | Aula 23 | Spring HATEOAS Manual (Maturidade Richardson Nível 3) | Maven | [`/services`](./services) |
 | **12** | [Cervejaria API](#projeto-12) | Aula 22 | Cache-Aside, Documentação OpenAPI viva & Observabilidade | Maven | [`/cervejaria`](./cervejaria) |
 | **11** | [Termo API](#projeto-11) | Aula 21 | Clone do Termo/Wordle, Spring Cache, Swagger UI & Actuator | Maven | [`/termo`](./termo) |
-| **10** | [Projeto Animes `[2 de 3]`](#projeto-10) | Aulas 19-20 | **Checkpoint 02**: Multi-domínio, 35 classes, 5 Validadores customizados | Maven | [`/projeto-anime 2`](./projeto-anime%202) |
+| **10** | [Projeto Animes `[2 de 3]`](#projeto-10) | Aulas 19-20 | **Checkpoint 02**: Multi-domínio, 35 classes, 5 Validadores customizados | Maven | [`/projeto-anime 2`](projeto-anime-2) |
 | **09** | [Music Catalog](#projeto-09) | Aula 17 | Spring Data REST, HATEOAS automático, DataLoader & Projections | Maven | [`/music`](./music) |
 | **08** | [Character](#projeto-08) | Aulas 16-17 | Refatoração para Arquitetura por Domínio (Package by Feature) | Maven | [`/character`](./character) |
 | **07** | [E-Commerce](#projeto-07) | Aulas 14-15 | DTOs, `@RequiredArgsConstructor`, Anotações customizadas & CPF/CNPJ | Maven | [`/e-commerce`](./e-commerce) |
-| **06** | [Projeto Animes `[1 de 3]`](#projeto-06) | Aulas 12-13 | **Checkpoint 01**: Relacionamentos `@OneToMany` e regras de negócio | Maven | [`/projeto-anime 1`](./projeto-anime%201) |
+| **06** | [Projeto Animes `[1 de 3]`](#projeto-06) | Aulas 12-13 | **Checkpoint 01**: Relacionamentos `@OneToMany` e regras de negócio | Maven | [`/projeto-anime 1`](projeto-anime-1) |
 | **05** | [Expense Tracker](#projeto-05) | Aula 11 | Gestão de despesas com Spring Data JPA & JpaRepository | Maven | [`/expense-tracker`](./expense-tracker) |
 | **04** | [Dragons API](#projeto-04) | Aula 09 | Exercício de CRUD, Delete idempotente e boas práticas HTTP | Maven | [`/dragons`](./dragons) |
 | **03** | [Heroes API](#projeto-03) | Aula 06 | Endpoints REST, Coleções em memória & CORS | Maven | [`/heroes`](./heroes) |
@@ -827,7 +827,7 @@ Início do módulo intensivo de **Segurança da Informação e Arquitetura Moder
 
 <a id="projeto-15"></a>
 ### Projeto 15 — Projeto Animes `[3 de 3 — Checkpoint 03]`
-> **Aulas:** Aula 25 (3º Semestre) | **Pasta:** [`/projeto-anime 3`](./projeto-anime%203) | **Build:** Maven  
+> **Aulas:** Aula 25 (3º Semestre) | **Pasta:** [`/projeto-anime 3`](projeto-anime-3) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: O clímax e versão definitiva da trilha iniciada no [Projeto Animes 1 de 3 (Projeto 06)](#projeto-06) e refinada no [Projeto Animes 2 de 3 (Projeto 10)](#projeto-10).*
 
 #### 📖 O que foi feito
@@ -968,7 +968,7 @@ Implementação do backend para o jogo "Termo" (versão brasileira do Wordle). E
 
 <a id="projeto-10"></a>
 ### Projeto 10 — Projeto Animes `[2 de 3 — Checkpoint 02]`
-> **Aulas:** Aula 19 e 20 (3º Semestre) | **Pasta:** [`/projeto-anime 2`](./projeto-anime%202) | **Build:** Maven  
+> **Aulas:** Aula 19 e 20 (3º Semestre) | **Pasta:** [`/projeto-anime 2`](projeto-anime-2) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: Evolução direta do [Projeto Animes 1 de 3 (Projeto 06)](#projeto-06). Prepara o terreno para o [Projeto Animes 3 de 3 (Projeto 15)](#projeto-15).*
 
 #### 📖 O que foi feito
@@ -1090,7 +1090,7 @@ Um salto enorme na maturidade do código! Refatoração para remover injeções 
 
 <a id="projeto-06"></a>
 ### Projeto 06 — Projeto Animes `[1 de 3 — Checkpoint 01]`
-> **Aulas:** Aula 12 e 13 (3º Semestre) | **Pasta:** [`/projeto-anime 1`](./projeto-anime%201) | **Build:** Maven  
+> **Aulas:** Aula 12 e 13 (3º Semestre) | **Pasta:** [`/projeto-anime 1`](projeto-anime-1) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: Primeira fase da espinha dorsal do curso. Evolui para o [Projeto Animes 2 de 3 (Projeto 10)](#projeto-10) e para o [Projeto Animes 3 de 3 (Projeto 15)](#projeto-15).*
 
 #### 📖 O que foi feito
@@ -1241,7 +1241,7 @@ Aplicação Desktop desenvolvida em JavaFX recriando o clássico jogo de cartas 
 #### 💬 Bastidores dos Commits
 - `f470b1b`: *aula 1 - Jogo 21 Baralho* — Configuração do projeto com JavaFX, montagem dos modelos de `Carta`, `Naipe` e `Monte`.
 - `64216a1`: *Aula 03 - Finalizando Jogo 21* — Implementação da lógica de pontuação, verificação de estouro da mão e condições de vitória.
-- *(Posteriormente, em `96da5d2` [Aula 36], foram realizados ajustes de alinhamento e organização do repositório).*
+- *(Posteriormente, em `96da5d2` [Aula 36](https://github.com/EnzoOkuizumiFiap/Java-Advanced-Aulas/commit/96da5d27c613fa3fb89cbbc473a0afcbc938d334), foram realizados ajustes de alinhamento e organização do repositório).*
 
 #### 📚 Assuntos e Conceitos
 - Orientação a Objetos clássica (Encapsulamento, Coesão e Polimorfismo)

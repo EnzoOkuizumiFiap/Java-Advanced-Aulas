@@ -2,7 +2,6 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
-      <profile default="true" name="Default" enabled="true" />
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
@@ -12,44 +11,6 @@
         <module name="game-finder" />
         <module name="services" />
       </profile>
-      <profile name="Annotation profile for heroes" enabled="true">
-        <sourceOutputDir name="target/generated-sources/annotations" />
-        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
-        </processorPath>
-        <module name="heroes" />
-        <module name="expense-tracker" />
-        <module name="dragons" />
-      </profile>
-      <profile name="Annotation profile for animes" enabled="true">
-        <sourceOutputDir name="target/generated-sources/annotations" />
-        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.44/lombok-1.18.44.jar" />
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.44/lombok-1.18.44.jar" />
-        </processorPath>
-        <module name="e-commerce" />
-        <module name="character" />
-        <module name="projeto-anime 3" />
-        <module name="music" />
-        <module name="projeto-anime 2" />
-        <module name="projeto-anime 1" />
-      </profile>
-      <profile name="Annotation profile for termo" enabled="true">
-        <sourceOutputDir name="target/generated-sources/annotations" />
-        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
-        </processorPath>
-        <module name="cervejaria" />
-        <module name="termo" />
-      </profile>
       <profile name="Gradle Imported" enabled="true">
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
@@ -57,15 +18,46 @@
         </processorPath>
         <module name="agendamento-ia.main" />
       </profile>
+      <profile name="Annotation profile for heroes" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="heroes" />
+        <module name="expense-tracker" />
+        <module name="dragons" />
+      </profile>
+      <profile name="Annotation profile for termo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="cervejaria" />
+        <module name="termo" />
+      </profile>
+      <profile name="Annotation profile for projeto-anime 3" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.44/lombok-1.18.44.jar" />
+        </processorPath>
+        <module name="projeto-anime-2" />
+        <module name="projeto-anime-1" />
+        <module name="e-commerce" />
+        <module name="character" />
+        <module name="music" />
+        <module name="projeto-anime-3" />
+      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
-      <module name="br.com.fiap.validator-service.main" target="17" />
-      <module name="br.com.fiap.validator-service.test" target="17" />
-      <module name="cripto.main" target="17" />
-      <module name="cripto.test" target="17" />
-      <module name="recipeplan" target="17" />
-      <module name="recipeplan.main" target="17" />
-      <module name="recipeplan.test" target="17" />
+      <module name="animes" target="17" />
+      <module name="animes (1)" target="17" />
+      <module name="animes (2)" target="17" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
@@ -73,11 +65,12 @@
       <module name="agendamento-ia" options="-parameters" />
       <module name="agendamento-ia.main" options="-parameters" />
       <module name="agendamento-ia.test" options="-parameters" />
+      <module name="animes" options="-parameters" />
+      <module name="animes (1)" options="-parameters" />
+      <module name="animes (2)" options="-parameters" />
       <module name="board-vault" options="-parameters" />
       <module name="board-vault.main" options="-parameters" />
       <module name="board-vault.test" options="-parameters" />
-      <module name="br.com.fiap.validator-service.main" options="-parameters" />
-      <module name="br.com.fiap.validator-service.test" options="-parameters" />
       <module name="car-sale" options="-parameters" />
       <module name="car-sale.main" options="-parameters" />
       <module name="car-sale.test" options="-parameters" />
@@ -92,8 +85,6 @@
       <module name="cripto-planner" options="-parameters" />
       <module name="cripto-planner.main" options="-parameters" />
       <module name="cripto-planner.test" options="-parameters" />
-      <module name="cripto.main" options="-parameters" />
-      <module name="cripto.test" options="-parameters" />
       <module name="dragons" options="-parameters" />
       <module name="e-commerce" options="-parameters" />
       <module name="eureka-server" options="-parameters" />
@@ -119,9 +110,9 @@
       <module name="payment-service" options="-parameters" />
       <module name="payment-service.main" options="-parameters" />
       <module name="payment-service.test" options="-parameters" />
-      <module name="projeto-anime 1" options="-parameters" />
-      <module name="projeto-anime 2" options="-parameters" />
-      <module name="projeto-anime 3" options="-parameters" />
+      <module name="projeto-anime-1" options="-parameters" />
+      <module name="projeto-anime-2" options="-parameters" />
+      <module name="projeto-anime-3" options="-parameters" />
       <module name="recipe-plan" options="-parameters" />
       <module name="recipe-plan.main" options="-parameters" />
       <module name="recipe-plan.test" options="-parameters" />
