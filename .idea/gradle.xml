@@ -4,178 +4,178 @@
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/agendamento-ia" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/16-spy" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/agendamento-ia" />
+            <option value="$PROJECT_DIR$/16-spy" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/board-vault" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/17-mypass" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/board-vault" />
+            <option value="$PROJECT_DIR$/17-mypass" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/car-sale" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/18-fiap-movies" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/car-sale" />
+            <option value="$PROJECT_DIR$/18-fiap-movies" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/chat" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/19-car-sale" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/chat" />
+            <option value="$PROJECT_DIR$/19-car-sale" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/cripto-planner" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/20-weather-planner" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/cripto-planner" />
+            <option value="$PROJECT_DIR$/20-weather-planner" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/fiap-movies" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/21-cripto-planner" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/fiap-movies" />
+            <option value="$PROJECT_DIR$/21-cripto-planner" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/mypass" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/22-board-vault" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/mypass" />
+            <option value="$PROJECT_DIR$/22-board-vault" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/navi" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/23-ticket-system/payment-service" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/navi" />
+            <option value="$PROJECT_DIR$/23-ticket-system/payment-service" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/paredao/vote-aggregator" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/23-ticket-system/service-descover" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/paredao/vote-aggregator" />
+            <option value="$PROJECT_DIR$/23-ticket-system/service-descover" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/paredao/voting-gateway" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/23-ticket-system/ticket-service" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/paredao/voting-gateway" />
+            <option value="$PROJECT_DIR$/23-ticket-system/ticket-service" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/recipe-plan" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/24-paredao/vote-aggregator" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/recipe-plan" />
+            <option value="$PROJECT_DIR$/24-paredao/vote-aggregator" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/space-mining/command-service" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/24-paredao/voting-gateway" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/space-mining/command-service" />
+            <option value="$PROJECT_DIR$/24-paredao/voting-gateway" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/space-mining/eureka-server" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/25-space-mining/command-service" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/space-mining/eureka-server" />
+            <option value="$PROJECT_DIR$/25-space-mining/command-service" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/space-mining/mining-service" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/25-space-mining/eureka-server" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/space-mining/mining-service" />
+            <option value="$PROJECT_DIR$/25-space-mining/eureka-server" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/space-mining/validator-service" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/25-space-mining/mining-service" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/space-mining/validator-service" />
+            <option value="$PROJECT_DIR$/25-space-mining/mining-service" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/spy" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/25-space-mining/validator-service" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/spy" />
+            <option value="$PROJECT_DIR$/25-space-mining/validator-service" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/suporte-pg" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/26-chat" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/suporte-pg" />
+            <option value="$PROJECT_DIR$/26-chat" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/ticket-system/payment-service" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/27-navi" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/ticket-system/payment-service" />
+            <option value="$PROJECT_DIR$/27-navi" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/ticket-system/service-descover" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/28-trip-canvas" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/ticket-system/service-descover" />
+            <option value="$PROJECT_DIR$/28-trip-canvas" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/ticket-system/ticket-service" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/29-recipe-plan" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/ticket-system/ticket-service" />
+            <option value="$PROJECT_DIR$/29-recipe-plan" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/trip-canvas" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/30-suporte-pg" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/trip-canvas" />
+            <option value="$PROJECT_DIR$/30-suporte-pg" />
           </set>
         </option>
       </GradleProjectSettings>
       <GradleProjectSettings>
-        <option name="externalProjectPath" value="$PROJECT_DIR$/weather-planner" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/31-agendamento-ia" />
         <option name="modules">
           <set>
-            <option value="$PROJECT_DIR$/weather-planner" />
+            <option value="$PROJECT_DIR$/31-agendamento-ia" />
           </set>
         </option>
       </GradleProjectSettings>

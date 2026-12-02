@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
-    <file url="file://$PROJECT_DIR$/cervejaria/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/character/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/dragons/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/e-commerce/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/expense-tracker/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/game-finder/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/heroes/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/movies/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/music/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/projeto-anime 2/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/projeto-anime-1/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/projeto-anime-2/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/projeto-anime-3/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/services/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/termo/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/vinteeum/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/vinteeum/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/12-cervejaria/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08-character/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/04-dragons/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07-e-commerce/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05-expense-tracker/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/14-game-finder/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-heroes/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-movies/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09-music/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06-projeto-anime-1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/10-projeto-anime-2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/15-projeto-anime-3/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/13-services/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/11-termo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-vinteeum/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-vinteeum/src/main/resources" charset="UTF-8" />
   </component>
 </project>

@@ -89,22 +89,22 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 
 | # | Projeto | Aulas | Foco Principal | Build | Pasta |
 |:---:|---|:---:|---|:---:|:---:|
-| **31** | [Agendamento com IA](#projeto-31) *(Clímax IA)* | Aula 45 | RAG com PGVector, Tool Calling Autônomo, Memória & Calendário Vaadin | Gradle | [`/agendamento-ia`](./agendamento-ia) |
-| **30** | [Suporte PG](#projeto-30) | Aula 44 | Ingestão Vetorial de PDF, PostgreSQL com PGVector & Chat Multimodal (Texto + Imagem) | Gradle | [`/suporte-pg`](./suporte-pg) |
-| **29** | [Recipe Plan](#projeto-29) | Aula 43 | Structured Output (`.entity`), Prompt de Chef, Validação Culinária & Vaadin | Gradle | [`/recipe-plan`](./recipe-plan) |
-| **28** | [Trip Canvas](#projeto-28) | Aula 42 | Tool Calling com `@Tool`, Roteiros Estruturados, Agendamento & Memória | Gradle | [`/trip-canvas`](./trip-canvas) |
-| **27** | [Navi](#projeto-27) | Aula 41 | Tradução de estilos com Google Gemini (`gemini-3.5-flash-lite`), SplitLayout & Vaadin | Gradle | [`/navi`](./navi) |
-| **26** | [Chat Ciências](#projeto-26) *(Marco IA)* | Aula 40 | Spring AI com OpenAI (`gpt-4o-mini`), Streaming Reativo com `Flux`, Advisors & Vaadin | Gradle | [`/chat`](./chat) |
-| **25** | [Space Mining](#projeto-25) *(Microsserviços)* | Aula 39 | Eureka, HTTP `@LoadBalanced`, Resiliência com Retry/Backoff/Jitter & RabbitMQ | Gradle | [`/space-mining`](./space-mining) |
-| **24** | [Paredão BBB](#projeto-24) *(Mensageria)* | Aula 38 | Mensageria assíncrona RabbitMQ, Buffer em memória (`ConcurrentHashMap`) & Flush agendado | Gradle | [`/paredao`](./paredao) |
-| **23** | [Ticket System (Microsserviços)](#projeto-23) | Aulas 35-36 | Eureka, Load Balancing, Pessimistic Lock, Resiliência & k6 | Gradle | [`/ticket-system`](./ticket-system) |
-| **22** | [Board Vault](#projeto-22) | Aula 34 | Catálogo de jogos de tabuleiro, versionamento DDL com Flyway | Gradle | [`/board-vault`](./board-vault) |
-| **21** | [Cripto Planner](#projeto-21) *(Evolução)* | Aula 33 | Consumo declarativo de APIs Cripto com REST Client *(Evolução do Proj 20)* | Gradle | [`/cripto-planner`](./cripto-planner) |
-| **20** | [Weather Planner](#projeto-20) *(Base)* | Aula 32 | Flyway Migrations, Docker (Postgres real) & `@HttpExchange` *(Origem do Proj 21)* | Gradle | [`/weather-planner`](./weather-planner) |
-| **19** | [Car Sale](#projeto-19) | Aulas 31-32 | Venda de veículos, comentários moderados & Lição do hashing | Gradle | [`/car-sale`](./car-sale) |
-| **18** | [FIAP Movies Auth](#projeto-18) *(Evolução)* | Aula 30 | RBAC (Role-Based Access Control), BCrypt & Claims no JWT *(Evolução do Proj 02)* | Gradle | [`/fiap-movies`](./fiap-movies) |
-| **17** | [MyPass](#projeto-17) | Aula 29 | Cofre de senhas com autenticação Bearer Token JWT | Gradle | [`/mypass`](./mypass) |
-| **16** | [Spy Agency](#projeto-16) | Aulas 26-28 | Migração Gradle, Spring Security, JWT com Chaves Assimétricas RSA | Gradle | [`/spy`](./spy) |
+| **31** | [Agendamento com IA](#projeto-31) *(Clímax IA)* | Aula 45 | RAG com PGVector, Tool Calling Autônomo, Memória & Calendário Vaadin | Gradle | [`/31-agendamento-ia`](./31-agendamento-ia) |
+| **30** | [Suporte PG](#projeto-30) | Aula 44 | Ingestão Vetorial de PDF, PostgreSQL com PGVector & Chat Multimodal (Texto + Imagem) | Gradle | [`/30-suporte-pg`](./30-suporte-pg) |
+| **29** | [Recipe Plan](#projeto-29) | Aula 43 | Structured Output (`.entity`), Prompt de Chef, Validação Culinária & Vaadin | Gradle | [`/29-recipe-plan`](./29-recipe-plan) |
+| **28** | [Trip Canvas](#projeto-28) | Aula 42 | Tool Calling com `@Tool`, Roteiros Estruturados, Agendamento & Memória | Gradle | [`/28-trip-canvas`](./28-trip-canvas) |
+| **27** | [Navi](#projeto-27) | Aula 41 | Tradução de estilos com Google Gemini (`gemini-3.5-flash-lite`), SplitLayout & Vaadin | Gradle | [`/27-navi`](./27-navi) |
+| **26** | [Chat Ciências](#projeto-26) *(Marco IA)* | Aula 40 | Spring AI com OpenAI (`gpt-4o-mini`), Streaming Reativo com `Flux`, Advisors & Vaadin | Gradle | [`/26-chat`](./26-chat) |
+| **25** | [Space Mining](#projeto-25) *(Microsserviços)* | Aula 39 | Eureka, HTTP `@LoadBalanced`, Resiliência com Retry/Backoff/Jitter & RabbitMQ | Gradle | [`/25-space-mining`](./25-space-mining) |
+| **24** | [Paredão BBB](#projeto-24) *(Mensageria)* | Aula 38 | Mensageria assíncrona RabbitMQ, Buffer em memória (`ConcurrentHashMap`) & Flush agendado | Gradle | [`/24-paredao`](./24-paredao) |
+| **23** | [Ticket System (Microsserviços)](#projeto-23) | Aulas 35-36 | Eureka, Load Balancing, Pessimistic Lock, Resiliência & k6 | Gradle | [`/23-ticket-system`](./23-ticket-system) |
+| **22** | [Board Vault](#projeto-22) | Aula 34 | Catálogo de jogos de tabuleiro, versionamento DDL com Flyway | Gradle | [`/22-board-vault`](./22-board-vault) |
+| **21** | [Cripto Planner](#projeto-21) *(Evolução)* | Aula 33 | Consumo declarativo de APIs Cripto com REST Client *(Evolução do Proj 20)* | Gradle | [`/21-cripto-planner`](./21-cripto-planner) |
+| **20** | [Weather Planner](#projeto-20) *(Base)* | Aula 32 | Flyway Migrations, Docker (Postgres real) & `@HttpExchange` *(Origem do Proj 21)* | Gradle | [`/20-weather-planner`](./20-weather-planner) |
+| **19** | [Car Sale](#projeto-19) | Aulas 31-32 | Venda de veículos, comentários moderados & Lição do hashing | Gradle | [`/19-car-sale`](./19-car-sale) |
+| **18** | [FIAP Movies Auth](#projeto-18) *(Evolução)* | Aula 30 | RBAC (Role-Based Access Control), BCrypt & Claims no JWT *(Evolução do Proj 02)* | Gradle | [`/18-fiap-movies`](./18-fiap-movies) |
+| **17** | [MyPass](#projeto-17) | Aula 29 | Cofre de senhas com autenticação Bearer Token JWT | Gradle | [`/17-mypass`](./17-mypass) |
+| **16** | [Spy Agency](#projeto-16) | Aulas 26-28 | Migração Gradle, Spring Security, JWT com Chaves Assimétricas RSA | Gradle | [`/16-spy`](./16-spy) |
 
 ---
 
@@ -112,21 +112,21 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 
 | # | Projeto | Aulas | Foco Principal | Build | Pasta |
 |:---:|---|:---:|---|:---:|:---:|
-| **15** | [Projeto Animes `[3 de 3]`](#projeto-15) | Aula 25 | **Checkpoint 03**: Síntese com Domínio, HATEOAS, Cache, OpenAPI & Actuator | Maven | [`/projeto-anime 3`](projeto-anime-3) |
-| **14** | [Game Finder](#projeto-14) | Aula 24 | Catálogo de Jogos com links navegáveis HATEOAS & Domínio | Maven | [`/game-finder`](./game-finder) |
-| **13** | [Services](#projeto-13) | Aula 23 | Spring HATEOAS Manual (Maturidade Richardson Nível 3) | Maven | [`/services`](./services) |
-| **12** | [Cervejaria API](#projeto-12) | Aula 22 | Cache-Aside, Documentação OpenAPI viva & Observabilidade | Maven | [`/cervejaria`](./cervejaria) |
-| **11** | [Termo API](#projeto-11) | Aula 21 | Clone do Termo/Wordle, Spring Cache, Swagger UI & Actuator | Maven | [`/termo`](./termo) |
-| **10** | [Projeto Animes `[2 de 3]`](#projeto-10) | Aulas 19-20 | **Checkpoint 02**: Multi-domínio, 35 classes, 5 Validadores customizados | Maven | [`/projeto-anime 2`](projeto-anime-2) |
-| **09** | [Music Catalog](#projeto-09) | Aula 17 | Spring Data REST, HATEOAS automático, DataLoader & Projections | Maven | [`/music`](./music) |
-| **08** | [Character](#projeto-08) | Aulas 16-17 | Refatoração para Arquitetura por Domínio (Package by Feature) | Maven | [`/character`](./character) |
-| **07** | [E-Commerce](#projeto-07) | Aulas 14-15 | DTOs, `@RequiredArgsConstructor`, Anotações customizadas & CPF/CNPJ | Maven | [`/e-commerce`](./e-commerce) |
-| **06** | [Projeto Animes `[1 de 3]`](#projeto-06) | Aulas 12-13 | **Checkpoint 01**: Relacionamentos `@OneToMany` e regras de negócio | Maven | [`/projeto-anime 1`](projeto-anime-1) |
-| **05** | [Expense Tracker](#projeto-05) | Aula 11 | Gestão de despesas com Spring Data JPA & JpaRepository | Maven | [`/expense-tracker`](./expense-tracker) |
-| **04** | [Dragons API](#projeto-04) | Aula 09 | Exercício de CRUD, Delete idempotente e boas práticas HTTP | Maven | [`/dragons`](./dragons) |
-| **03** | [Heroes API](#projeto-03) | Aula 06 | Endpoints REST, Coleções em memória & CORS | Maven | [`/heroes`](./heroes) |
-| **02** | [Movies API](#projeto-02) *(Base)* | Aulas 04-10 | Introdução ao Spring Boot, REST, ResponseEntity, JPA & H2 *(Evolui no Proj 18)* | Maven | [`/movies`](./movies) |
-| **01** | [Jogo 21 (Vinte e Um)](#projeto-01) | Aulas 01-03 | JavaFX Desktop, FXML, POO e Regras de Cartas | Maven | [`/vinteeum`](./vinteeum) |
+| **15** | [Projeto Animes `[3 de 3]`](#projeto-15) | Aula 25 | **Checkpoint 03**: Síntese com Domínio, HATEOAS, Cache, OpenAPI & Actuator | Maven | [`/15-projeto-anime-3`](./15-projeto-anime-3) |
+| **14** | [Game Finder](#projeto-14) | Aula 24 | Catálogo de Jogos com links navegáveis HATEOAS & Domínio | Maven | [`/14-game-finder`](./14-game-finder) |
+| **13** | [Services](#projeto-13) | Aula 23 | Spring HATEOAS Manual (Maturidade Richardson Nível 3) | Maven | [`/13-services`](./13-services) |
+| **12** | [Cervejaria API](#projeto-12) | Aula 22 | Cache-Aside, Documentação OpenAPI viva & Observabilidade | Maven | [`/12-cervejaria`](./12-cervejaria) |
+| **11** | [Termo API](#projeto-11) | Aula 21 | Clone do Termo/Wordle, Spring Cache, Swagger UI & Actuator | Maven | [`/11-termo`](./11-termo) |
+| **10** | [Projeto Animes `[2 de 3]`](#projeto-10) | Aulas 19-20 | **Checkpoint 02**: Multi-domínio, 35 classes, 5 Validadores customizados | Maven | [`/10-projeto-anime-2`](./10-projeto-anime-2) |
+| **09** | [Music Catalog](#projeto-09) | Aula 17 | Spring Data REST, HATEOAS automático, DataLoader & Projections | Maven | [`/09-music`](./09-music) |
+| **08** | [Character](#projeto-08) | Aulas 16-17 | Refatoração para Arquitetura por Domínio (Package by Feature) | Maven | [`/08-character`](./08-character) |
+| **07** | [E-Commerce](#projeto-07) | Aulas 14-15 | DTOs, `@RequiredArgsConstructor`, Anotações customizadas & CPF/CNPJ | Maven | [`/07-e-commerce`](./07-e-commerce) |
+| **06** | [Projeto Animes `[1 de 3]`](#projeto-06) | Aulas 12-13 | **Checkpoint 01**: Relacionamentos `@OneToMany` e regras de negócio | Maven | [`/06-projeto-anime-1`](./06-projeto-anime-1) |
+| **05** | [Expense Tracker](#projeto-05) | Aula 11 | Gestão de despesas com Spring Data JPA & JpaRepository | Maven | [`/05-expense-tracker`](./05-expense-tracker) |
+| **04** | [Dragons API](#projeto-04) | Aula 09 | Exercício de CRUD, Delete idempotente e boas práticas HTTP | Maven | [`/04-dragons`](./04-dragons) |
+| **03** | [Heroes API](#projeto-03) | Aula 06 | Endpoints REST, Coleções em memória & CORS | Maven | [`/03-heroes`](./03-heroes) |
+| **02** | [Movies API](#projeto-02) *(Base)* | Aulas 04-10 | Introdução ao Spring Boot, REST, ResponseEntity, JPA & H2 *(Evolui no Proj 18)* | Maven | [`/02-movies`](./02-movies) |
+| **01** | [Jogo 21 (Vinte e Um)](#projeto-01) | Aulas 01-03 | JavaFX Desktop, FXML, POO e Regras de Cartas | Maven | [`/01-vinteeum`](./01-vinteeum) |
 
 ---
 
@@ -136,7 +136,7 @@ A trilha cobre uma jornada de amadurecimento técnico completa:
 
 <a id="projeto-31"></a>
 ### Projeto 31 — Agendamento com IA (RAG, Tool Calling & Calendário Vaadin)
-> **Aulas:** Aula 45 (4º Semestre) | **Pasta:** [`/agendamento-ia`](./agendamento-ia) | **Build:** Gradle  
+> **Aulas:** Aula 45 (4º Semestre) | **Pasta:** [`/31-agendamento-ia`](./31-agendamento-ia) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: O clímax e síntese máxima da trilha de Inteligência Artificial do 4º Semestre! Unifica o padrão de Tool Calling introduzido no [Projeto 28 (Trip Canvas)](#projeto-28) com a arquitetura RAG e o banco de dados vetorial PGVector explorados no [Projeto 30 (Suporte PG)](#projeto-30).*
 
 #### 📖 O que foi feito
@@ -201,7 +201,7 @@ O ecossistema conta com:
 
 <a id="projeto-30"></a>
 ### Projeto 30 — Suporte PG (RAG em PDFs, PGVector & Chat Multimodal)
-> **Aulas:** Aula 44 (4º Semestre) | **Pasta:** [`/suporte-pg`](./suporte-pg) | **Build:** Gradle  
+> **Aulas:** Aula 44 (4º Semestre) | **Pasta:** [`/30-suporte-pg`](./30-suporte-pg) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: Introduz a infraestrutura de bancos vetoriais com PGVector e leitura semântica de arquivos PDF, servindo de base arquitetural para o [Projeto 31 (Agendamento com IA)](#projeto-31).*
 
 #### 📖 O que foi feito
@@ -249,7 +249,7 @@ O assistente (`ChatService`) utiliza o `QuestionAnswerAdvisor` para buscar trech
 
 <a id="projeto-29"></a>
 ### Projeto 29 — Recipe Plan (Structured Output & Chef Prompt)
-> **Aulas:** Aula 43 (4º Semestre) | **Pasta:** [`/recipe-plan`](./recipe-plan) | **Build:** Gradle
+> **Aulas:** Aula 43 (4º Semestre) | **Pasta:** [`/29-recipe-plan`](./29-recipe-plan) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Gerador e planejador gastronômico inteligente com interface gráfica web em Vaadin. O grande foco deste projeto é a extração de **Structured Outputs (Saídas Estruturadas)** via Spring AI: a IA não devolve mero texto livre, mas sim instâncias estruturadas de objetos Java tipados (`Recipe.class` contendo uma coleção de `Ingredient`) utilizando o método `.entity(Recipe.class)`.
@@ -286,7 +286,7 @@ O serviço conta com um System Prompt altamente refinado (papel de Chef experien
 
 <a id="projeto-28"></a>
 ### Projeto 28 — Trip Canvas (Tool Calling, Roteiros & Vaadin)
-> **Aulas:** Aula 42 (4º Semestre) | **Pasta:** [`/trip-canvas`](./trip-canvas) | **Build:** Gradle  
+> **Aulas:** Aula 42 (4º Semestre) | **Pasta:** [`/28-trip-canvas`](./28-trip-canvas) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: Introduz a capacidade de **Tool Calling (Function Calling)** com anotações `@Tool`, conceito chave reaplicado e expandido no [Projeto 31 (Agendamento com IA)](#projeto-31).*
 
 #### 📖 O que foi feito
@@ -340,7 +340,7 @@ Plataforma inteligente de auxílio ao turismo e planejamento de viagens com inte
 
 <a id="projeto-27"></a>
 ### Projeto 27 — Navi (Tradução de Estilos com Google Gemini)
-> **Aulas:** Aula 41 (4º Semestre) | **Pasta:** [`/navi`](./navi) | **Build:** Gradle
+> **Aulas:** Aula 41 (4º Semestre) | **Pasta:** [`/27-navi`](./27-navi) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Tradutor universal de estilos e personas de linguagem. O usuário digita qualquer texto original e seleciona um estilo através do componente personalizado `StyleSelector`; a IA então reescreve a mensagem preservando rigorosamente o sentido original, adaptando o linguajar para estilos marcantes como: *Gíria das ruas*, *Criança de 2 anos*, *Juridiquês*, *Caipira* e *Fausto Silva ("Ô loco, bicho!")*.
@@ -379,7 +379,7 @@ O projeto marca a exploração do ecossistema **Google Gemini (`gemini-3.5-flash
 
 <a id="projeto-26"></a>
 ### Projeto 26 — Chat Ciências (Spring AI, Streaming Reativo & Vaadin)
-> **Aulas:** Aula 40 (4º Semestre) | **Pasta:** [`/chat`](./chat) | **Build:** Gradle  
+> **Aulas:** Aula 40 (4º Semestre) | **Pasta:** [`/26-chat`](./26-chat) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: O marco inicial de toda a jornada de Inteligência Artificial Generativa e Spring AI no 4º Semestre.*
 
 #### 📖 O que foi feito
@@ -431,7 +431,7 @@ O projeto estabeleceu as fundações do uso corporativo de LLMs no Spring: confi
 
 <a id="projeto-25"></a>
 ### Projeto 25 — Space Mining (Microsserviços, Retry com Jitter & RabbitMQ)
-> **Aulas:** Aula 39 (4º Semestre) | **Pasta:** [`/space-mining`](./space-mining) | **Build:** Gradle Multi-Project  
+> **Aulas:** Aula 39 (4º Semestre) | **Pasta:** [`/25-space-mining`](./25-space-mining) | **Build:** Gradle Multi-Project  
 > 🔗 *Conexão de Continuidade: A síntese perfeita que combina a arquitetura de microsserviços do [Projeto 23 (Ticket System)](#projeto-23) com o poder da mensageria assíncrona do [Projeto 24 (Paredão BBB)](#projeto-24).*
 
 #### 📖 O que foi feito
@@ -493,7 +493,7 @@ O ecossistema é formado por 4 serviços:
 
 <a id="projeto-24"></a>
 ### Projeto 24 — Paredão BBB (Mensageria Assíncrona, RabbitMQ & Buffer Flush)
-> **Aulas:** Aula 38 (4º Semestre) | **Pasta:** [`/paredao`](./paredao) | **Build:** Gradle Multi-Project  
+> **Aulas:** Aula 38 (4º Semestre) | **Pasta:** [`/24-paredao`](./24-paredao) | **Build:** Gradle Multi-Project  
 > 🔗 *Conexão de Continuidade: Introduz o ecossistema de mensageria assíncrona com RabbitMQ e o padrão Buffer/Flush, que é reutilizado no [Projeto 25 (Space Mining)](#projeto-25).*
 
 #### 📖 O que foi feito
@@ -558,7 +558,7 @@ O sistema desacopla a recepção do voto da sua gravação física através de u
 
 <a id="projeto-23"></a>
 ### Projeto 23 — Ticket System (Microsserviços & Resiliência)
-> **Aulas:** Aula 35 e 36 (4º Semestre) | **Pasta:** [`/ticket-system`](./ticket-system) | **Build:** Gradle Multi-Project
+> **Aulas:** Aula 35 e 36 (4º Semestre) | **Pasta:** [`/23-ticket-system`](./23-ticket-system) | **Build:** Gradle Multi-Project
 
 #### 📖 O que foi feito
 **O auge da complexidade técnica e arquitetural da disciplina!** Um ecossistema completo de **Microsserviços Distribuídos** voltado para venda de ingressos sob altíssima concorrência.
@@ -607,7 +607,7 @@ O ecossistema é composto por 3 microsserviços + suíte de teste de corrida com
 
 <a id="projeto-22"></a>
 ### Projeto 22 — Board Vault
-> **Aulas:** Aula 34 (4º Semestre) | **Pasta:** [`/board-vault`](./board-vault) | **Build:** Gradle
+> **Aulas:** Aula 34 (4º Semestre) | **Pasta:** [`/22-board-vault`](./22-board-vault) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Cofre e catálogo para amantes de Jogos de Tabuleiro (Board Games). Foco total na excelência de versionamento de banco de dados corporativo com Flyway no PostgreSQL real, garantindo que todas as tabelas, índices e dados iniciais sejam aplicados através de migrações DDL versionadas (`V1__create_table_boardgames.sql` e `V2__create_games.sql`).
@@ -635,7 +635,7 @@ Cofre e catálogo para amantes de Jogos de Tabuleiro (Board Games). Foco total n
 
 <a id="projeto-21"></a>
 ### Projeto 21 — Cripto Planner
-> **Aulas:** Aula 33 (4º Semestre) | **Pasta:** [`/cripto-planner`](./cripto-planner) | **Build:** Gradle  
+> **Aulas:** Aula 33 (4º Semestre) | **Pasta:** [`/21-cripto-planner`](./21-cripto-planner) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: Aplicação prática do padrão `@HttpExchange` introduzido no [Projeto 20 (Weather Planner)](#projeto-20), migrando do domínio meteorológico para cotações de criptoativos.*
 
 #### 📖 O que foi feito
@@ -666,7 +666,7 @@ Exercício prático de consolidação de clientes HTTP declarativos. Integra com
 
 <a id="projeto-20"></a>
 ### Projeto 20 — Weather Planner
-> **Aulas:** Aula 32 (4º Semestre) | **Pasta:** [`/weather-planner`](./weather-planner) | **Build:** Gradle  
+> **Aulas:** Aula 32 (4º Semestre) | **Pasta:** [`/20-weather-planner`](./20-weather-planner) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: Introduz o padrão de clientes declarativos `@HttpExchange`, que é aprofundado no [Projeto 21 (Cripto Planner)](#projeto-21).*
 
 #### 📖 O que foi feito
@@ -698,7 +698,7 @@ Planejador de atividades com base na previsão meteorológica. Marca a transiç�
 
 <a id="projeto-19"></a>
 ### Projeto 19 — Car Sale
-> **Aulas:** Aula 31 e 32 (4º Semestre) | **Pasta:** [`/car-sale`](./car-sale) | **Build:** Gradle
+> **Aulas:** Aula 31 e 32 (4º Semestre) | **Pasta:** [`/19-car-sale`](./19-car-sale) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Plataforma de venda de automóveis com sistema de comentários e moderação. Projeto que consolidou a autenticação RBAC, separação por domínios (`car`, `comments`, `user`), tratamento de exceções com DTOs de erro e uma das lições práticas mais marcantes do semestre sobre fluxo de autenticação e hashing de senhas.
@@ -730,7 +730,7 @@ Plataforma de venda de automóveis com sistema de comentários e moderação. Pr
 
 <a id="projeto-18"></a>
 ### Projeto 18 — FIAP Movies Auth
-> **Aulas:** Aula 30 (4º Semestre) | **Pasta:** [`/fiap-movies`](./fiap-movies) | **Build:** Gradle  
+> **Aulas:** Aula 30 (4º Semestre) | **Pasta:** [`/18-fiap-movies`](./18-fiap-movies) | **Build:** Gradle  
 > 🔗 *Conexão de Continuidade: Evolução direta do [Projeto 02 (Movies API)](#projeto-02), integrando autenticação avançada, controle de acesso RBAC e gerenciamento de Watchlist por usuário.*
 
 #### 📖 O que foi feito
@@ -763,7 +763,7 @@ A releitura madura do domínio de filmes. O projeto integra autenticação e aut
 
 <a id="projeto-17"></a>
 ### Projeto 17 — MyPass
-> **Aulas:** Aula 29 (4º Semestre) | **Pasta:** [`/mypass`](./mypass) | **Build:** Gradle
+> **Aulas:** Aula 29 (4º Semestre) | **Pasta:** [`/17-mypass`](./17-mypass) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Cofre virtual seguro para gerenciamento de credenciais e senhas (MyPass). Aplica a autenticação JWT em um caso de uso de alta sensibilidade, onde endpoints públicos (como login) são explicitamente liberados enquanto os endpoints do cofre exigem Bearer Token válido.
@@ -790,7 +790,7 @@ Cofre virtual seguro para gerenciamento de credenciais e senhas (MyPass). Aplica
 
 <a id="projeto-16"></a>
 ### Projeto 16 — Spy Agency
-> **Aulas:** Aula 26 a 28 (4º Semestre) | **Pasta:** [`/spy`](./spy) | **Build:** Gradle
+> **Aulas:** Aula 26 a 28 (4º Semestre) | **Pasta:** [`/16-spy`](./16-spy) | **Build:** Gradle
 
 #### 📖 O que foi feito
 Início do módulo intensivo de **Segurança da Informação e Arquitetura Moderna** no 4º Semestre. Marca a transição para **Gradle (Groovy DSL)** e para o **Spring Boot 4.x**. O projeto começou com segurança básica (HTTP Basic) e evoluiu rapidamente para uma arquitetura **Stateless com OAuth2 Resource Server e autenticação JWT assinada por par de chaves criptográficas assimétricas RSA**!
@@ -827,7 +827,7 @@ Início do módulo intensivo de **Segurança da Informação e Arquitetura Moder
 
 <a id="projeto-15"></a>
 ### Projeto 15 — Projeto Animes `[3 de 3 — Checkpoint 03]`
-> **Aulas:** Aula 25 (3º Semestre) | **Pasta:** [`/projeto-anime 3`](projeto-anime-3) | **Build:** Maven  
+> **Aulas:** Aula 25 (3º Semestre) | **Pasta:** [`/15-projeto-anime-3`](./15-projeto-anime-3) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: O clímax e versão definitiva da trilha iniciada no [Projeto Animes 1 de 3 (Projeto 06)](#projeto-06) e refinada no [Projeto Animes 2 de 3 (Projeto 10)](#projeto-10).*
 
 #### 📖 O que foi feito
@@ -859,7 +859,7 @@ O grande encerramento e síntese do 3º Semestre! O **Checkpoint 03** do Projeto
 
 <a id="projeto-14"></a>
 ### Projeto 14 — Game Finder
-> **Aulas:** Aula 24 (3º Semestre) | **Pasta:** [`/game-finder`](./game-finder) | **Build:** Maven
+> **Aulas:** Aula 24 (3º Semestre) | **Pasta:** [`/14-game-finder`](./14-game-finder) | **Build:** Maven
 
 #### 📖 O que foi feito
 Catálogo de jogos eletrônicos estruturado por domínios (`game`, `genre`, `plataform`). Encerra a sequência de exercícios do 3º semestre unindo a navegação hipermídia HATEOAS com documentação visual Swagger e relacionamentos entre entidades JPA (plataformas e gêneros de cada jogo).
@@ -884,7 +884,7 @@ Catálogo de jogos eletrônicos estruturado por domínios (`game`, `genre`, `pla
 
 <a id="projeto-13"></a>
 ### Projeto 13 — Services
-> **Aulas:** Aula 23 (3º Semestre) | **Pasta:** [`/services`](./services) | **Build:** Maven
+> **Aulas:** Aula 23 (3º Semestre) | **Pasta:** [`/13-services`](./13-services) | **Build:** Maven
 
 #### 📖 O que foi feito
 Projeto dedicado ao aprendizado do **Nível 3 do Modelo de Maturidade de Richardson: HATEOAS (Hypermedia As The Engine Of Application State)**. Diferente do Spring Data REST que faz isso de forma automática, aqui os links navegáveis foram construídos **manualmente** através do `spring-boot-starter-hateoas` para prestadores de serviços profissionais, categorias e localizações.
@@ -911,7 +911,7 @@ Projeto dedicado ao aprendizado do **Nível 3 do Modelo de Maturidade de Richard
 
 <a id="projeto-12"></a>
 ### Projeto 12 — Cervejaria API
-> **Aulas:** Aula 22 (3º Semestre) | **Pasta:** [`/cervejaria`](./cervejaria) | **Build:** Maven
+> **Aulas:** Aula 22 (3º Semestre) | **Pasta:** [`/12-cervejaria`](./12-cervejaria) | **Build:** Maven
 
 #### 📖 O que foi feito
 API para catálogo de cervejarias e rótulos de cerveja, aplicando as técnicas de Caching e Observabilidade da aula anterior em um cenário de comércio/catálogo com Mock Data inicial.
@@ -938,7 +938,7 @@ API para catálogo de cervejarias e rótulos de cerveja, aplicando as técnicas 
 
 <a id="projeto-11"></a>
 ### Projeto 11 — Termo API
-> **Aulas:** Aula 21 (3º Semestre) | **Pasta:** [`/termo`](./termo) | **Build:** Maven
+> **Aulas:** Aula 21 (3º Semestre) | **Pasta:** [`/11-termo`](./11-termo) | **Build:** Maven
 
 #### 📖 O que foi feito
 Implementação do backend para o jogo "Termo" (versão brasileira do Wordle). Este projeto introduziu conceitos fundamentais de **performance com Caching em memória**, **documentação interativa via Swagger OpenAPI** e **observabilidade de microsserviços via Spring Boot Actuator e Admin Client**.
@@ -968,7 +968,7 @@ Implementação do backend para o jogo "Termo" (versão brasileira do Wordle). E
 
 <a id="projeto-10"></a>
 ### Projeto 10 — Projeto Animes `[2 de 3 — Checkpoint 02]`
-> **Aulas:** Aula 19 e 20 (3º Semestre) | **Pasta:** [`/projeto-anime 2`](projeto-anime-2) | **Build:** Maven  
+> **Aulas:** Aula 19 e 20 (3º Semestre) | **Pasta:** [`/10-projeto-anime-2`](./10-projeto-anime-2) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: Evolução direta do [Projeto Animes 1 de 3 (Projeto 06)](#projeto-06). Prepara o terreno para o [Projeto Animes 3 de 3 (Projeto 15)](#projeto-15).*
 
 #### 📖 O que foi feito
@@ -1001,7 +1001,7 @@ Implementação do backend para o jogo "Termo" (versão brasileira do Wordle). E
 
 <a id="projeto-09"></a>
 ### Projeto 09 — Music Catalog
-> **Aulas:** Aula 17 (3º Semestre) | **Pasta:** [`/music`](./music) | **Build:** Maven
+> **Aulas:** Aula 17 (3º Semestre) | **Pasta:** [`/09-music`](./09-music) | **Build:** Maven
 
 #### 📖 O que foi feito
 Catálogo musical gerenciando Álbuns, Artistas, Gêneros e Músicas. O projeto explorou os recursos do **Spring Data REST** para geração automática e padronizada de endpoints RESTful com links hipermídia nativos, carga inicial de dados via `CommandLineRunner` e projeções de dados (`Projections`).
@@ -1028,7 +1028,7 @@ Catálogo musical gerenciando Álbuns, Artistas, Gêneros e Músicas. O projeto 
 
 <a id="projeto-08"></a>
 ### Projeto 08 — Character
-> **Aulas:** Aula 16 e 17 (3º Semestre) | **Pasta:** [`/character`](./character) | **Build:** Maven
+> **Aulas:** Aula 16 e 17 (3º Semestre) | **Pasta:** [`/08-character`](./08-character) | **Build:** Maven
 
 #### 📖 O que foi feito
 Projeto dedicado à refatoração estrutural de pacotes. O objetivo central foi abandonar a organização de pacotes técnica tradicional (*package by layer*) e migrar para uma **Arquitetura Orientada a Domínio (*package by feature*)**, agregando entidades, controllers, DTOs e validadores dentro do contexto específico do personagem.
@@ -1057,7 +1057,7 @@ Projeto dedicado à refatoração estrutural de pacotes. O objetivo central foi 
 
 <a id="projeto-07"></a>
 ### Projeto 07 — E-Commerce
-> **Aulas:** Aula 14 e 15 (3º Semestre) | **Pasta:** [`/e-commerce`](./e-commerce) | **Build:** Maven
+> **Aulas:** Aula 14 e 15 (3º Semestre) | **Pasta:** [`/07-e-commerce`](./07-e-commerce) | **Build:** Maven
 
 #### 📖 O que foi feito
 Um salto enorme na maturidade do código! Refatoração para remover injeções mágicas com `@Autowired` adotando injeção via construtor com Lombok (`@RequiredArgsConstructor`). Introdução do padrão **DTO** e implementação de **validações customizadas complexas**, incluindo validação algorítmica de CPF/CNPJ com cálculo de dígitos e validações condicionais baseadas no papel (Role) do usuário.
@@ -1090,7 +1090,7 @@ Um salto enorme na maturidade do código! Refatoração para remover injeções 
 
 <a id="projeto-06"></a>
 ### Projeto 06 — Projeto Animes `[1 de 3 — Checkpoint 01]`
-> **Aulas:** Aula 12 e 13 (3º Semestre) | **Pasta:** [`/projeto-anime 1`](projeto-anime-1) | **Build:** Maven  
+> **Aulas:** Aula 12 e 13 (3º Semestre) | **Pasta:** [`/06-projeto-anime-1`](./06-projeto-anime-1) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: Primeira fase da espinha dorsal do curso. Evolui para o [Projeto Animes 2 de 3 (Projeto 10)](#projeto-10) e para o [Projeto Animes 3 de 3 (Projeto 15)](#projeto-15).*
 
 #### 📖 O que foi feito
@@ -1119,7 +1119,7 @@ Um salto enorme na maturidade do código! Refatoração para remover injeções 
 
 <a id="projeto-05"></a>
 ### Projeto 05 — Expense Tracker
-> **Aulas:** Aula 11 (3º Semestre) | **Pasta:** [`/expense-tracker`](./expense-tracker) | **Build:** Maven
+> **Aulas:** Aula 11 (3º Semestre) | **Pasta:** [`/05-expense-tracker`](./05-expense-tracker) | **Build:** Maven
 
 #### 📖 O que foi feito
 Sistema de controle de despesas financeiras com cadastro de valores, descrições, categorias e datas, focado na utilização extensiva de interfaces do Spring Data JPA (`ExpenseRepository extends JpaRepository<Expense, Long>`).
@@ -1145,7 +1145,7 @@ Sistema de controle de despesas financeiras com cadastro de valores, descriçõe
 
 <a id="projeto-04"></a>
 ### Projeto 04 — Dragons API
-> **Aulas:** Aula 09 (3º Semestre) | **Pasta:** [`/dragons`](./dragons) | **Build:** Maven
+> **Aulas:** Aula 09 (3º Semestre) | **Pasta:** [`/04-dragons`](./04-dragons) | **Build:** Maven
 
 #### 📖 O que foi feito
 Exercício de CRUD completo de dragões, focado na semântica correta das operações HTTP, com ênfase especial na idempotência do verbo `DELETE` e no tratamento elegante de recursos inexistentes usando `Optional` e `ResponseStatusException`.
@@ -1173,7 +1173,7 @@ Exercício de CRUD completo de dragões, focado na semântica correta das opera�
 
 <a id="projeto-03"></a>
 ### Projeto 03 — Heroes API
-> **Aulas:** Aula 06 (3º Semestre) | **Pasta:** [`/heroes`](./heroes) | **Build:** Maven
+> **Aulas:** Aula 06 (3º Semestre) | **Pasta:** [`/03-heroes`](./03-heroes) | **Build:** Maven
 
 #### 📖 O que foi feito
 API RESTful criada como exercício de fixação para consolidação de Controllers e Services no Spring Boot, gerenciando heróis e configurando políticas de CORS para permitir requisições seguras de front-ends externos.
@@ -1199,7 +1199,7 @@ API RESTful criada como exercício de fixação para consolidação de Controlle
 
 <a id="projeto-02"></a>
 ### Projeto 02 — Movies API
-> **Aulas:** Aula 04 a 10 (3º Semestre) | **Pasta:** [`/movies`](./movies) | **Build:** Maven  
+> **Aulas:** Aula 04 a 10 (3º Semestre) | **Pasta:** [`/02-movies`](./02-movies) | **Build:** Maven  
 > 🔗 *Conexão de Continuidade: O domínio de filmes explorado aqui serve como base e evolui no [Projeto 18 (FIAP Movies Auth)](#projeto-18) com segurança JWT, BCrypt e RBAC.*
 
 #### 📖 O que foi feito
@@ -1233,7 +1233,7 @@ O pontapé inicial no universo Spring Boot! A API começou gerenciando uma lista
 
 <a id="projeto-01"></a>
 ### Projeto 01 — Jogo 21 (Vinte e Um)
-> **Aulas:** Aula 01 a 03 (3º Semestre) | **Pasta:** [`/vinteeum`](./vinteeum) | **Build:** Maven
+> **Aulas:** Aula 01 a 03 (3º Semestre) | **Pasta:** [`/01-vinteeum`](./01-vinteeum) | **Build:** Maven
 
 #### 📖 O que foi feito
 Aplicação Desktop desenvolvida em JavaFX recriando o clássico jogo de cartas Blackjack (21). O projeto possui interface gráfica interativa com carregamento dinâmico de sprites de baralho (`classic-cards`), controle de fluxo de rodadas, regras de pontuação dinâmica do Ás (valendo 1 ou 11) e tomada de decisões automatizada da mesa/computador.
@@ -1272,7 +1272,7 @@ Aplicação Desktop desenvolvida em JavaFX recriando o clássico jogo de cartas 
 ---
 
 ### 1. Projetos com Gradle (`build.gradle`) — Padrão do 4º Semestre
-Para executar qualquer projeto individual baseado em Gradle (ex: `agendamento-ia`, `suporte-pg`, `recipe-plan`, `trip-canvas`, `navi`, `chat`, `board-vault`, `cripto-planner`, `weather-planner`, `car-sale`, `fiap-movies`, `mypass`, `spy`):
+Para executar qualquer projeto individual baseado em Gradle (ex: `31-agendamento-ia`, `30-suporte-pg`, `29-recipe-plan`, `28-trip-canvas`, `27-navi`, `26-chat`, `22-board-vault`, `21-cripto-planner`, `20-weather-planner`, `19-car-sale`, `18-fiap-movies`, `17-mypass`, `16-spy`):
 ```bash
 cd "nome-do-projeto"
 
@@ -1283,7 +1283,7 @@ cd "nome-do-projeto"
 ---
 
 ### 2. Projetos com Maven (`pom.xml`) — Padrão do 3º Semestre
-Para executar qualquer projeto baseado em Maven (ex: `projeto-anime 3`, `game-finder`, `services`, `cervejaria`, `termo`, `projeto-anime 2`, `e-commerce`, `movies`):
+Para executar qualquer projeto baseado em Maven (ex: `15-projeto-anime-3`, `14-game-finder`, `13-services`, `12-cervejaria`, `11-termo`, `10-projeto-anime-2`, `07-e-commerce`, `02-movies`):
 ```bash
 cd "nome-do-projeto"
 
@@ -1296,7 +1296,7 @@ mvn spring-boot:run
 
 Para o **Projeto 01 — Jogo 21 (JavaFX Desktop)**:
 ```bash
-cd vinteeum
+cd 01-vinteeum
 ./mvnw javafx:run
 ```
 
@@ -1311,7 +1311,7 @@ Suba o banco PostgreSQL via Docker antes de rodar a aplicação para que as migr
 docker run --name postgres-fiap -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=fiap_db -p 5432:5432 -d postgres:latest
 
 # Em seguida, execute a aplicação desejada
-cd weather-planner
+cd 20-weather-planner
 ./gradlew bootRun
 ```
 
@@ -1336,21 +1336,21 @@ Abra 3 terminais separados e inicie os serviços na seguinte ordem:
 
 ```bash
 # Terminal 1 — Inicie o Eureka Service Discovery (Porta 8761)
-cd ticket-system/service-descover
+cd 23-ticket-system/service-descover
 ./gradlew bootRun
 
 # Terminal 2 — Inicie o Serviço de Ingressos (Porta 8080)
-cd ticket-system/ticket-service
+cd 23-ticket-system/ticket-service
 ./gradlew bootRun
 
 # Terminal 3 — Inicie o Serviço de Pagamentos (Porta dinâmica)
-cd ticket-system/payment-service
+cd 23-ticket-system/payment-service
 ./gradlew bootRun
 ```
 
 Para executar o **teste de concorrência e comprovar o bloqueio contra Race Conditions**:
 ```bash
-cd ticket-system
+cd 23-ticket-system
 k6 run purchase-race-test.js
 ```
 
@@ -1361,11 +1361,11 @@ Certifique-se de que o **RabbitMQ** está rodando, abra 2 terminais e inicie os 
 
 ```bash
 # Terminal 1 — Inicie o Voting Gateway (Produtor WebFlux)
-cd paredao/voting-gateway
+cd 24-paredao/voting-gateway
 ./gradlew bootRun
 
 # Terminal 2 — Inicie o Vote Aggregator (Consumidor & Buffer Flush)
-cd paredao/vote-aggregator
+cd 24-paredao/vote-aggregator
 ./gradlew bootRun
 ```
 
@@ -1382,19 +1382,19 @@ Com o **RabbitMQ** ativo, abra 4 terminais e inicie os serviços na ordem recome
 
 ```bash
 # Terminal 1 — Eureka Service Discovery (Porta 8761)
-cd space-mining/eureka-server
+cd 25-space-mining/eureka-server
 ./gradlew bootRun
 
 # Terminal 2 — Validator Service (Validação, Retry com Jitter & Rabbit Publisher)
-cd space-mining/validator-service
+cd 25-space-mining/validator-service
 ./gradlew bootRun
 
 # Terminal 3 — Mining Service (Consumidor Rabbit & Agregador H2)
-cd space-mining/mining-service
+cd 25-space-mining/mining-service
 ./gradlew bootRun
 
 # Terminal 4 — Command Service (Ponto de Entrada REST)
-cd space-mining/command-service
+cd 25-space-mining/command-service
 ./gradlew bootRun
 ```
 
@@ -1418,7 +1418,7 @@ set OPENAI_API_KEY=sua-chave-aqui
 set GOOGLE_GENAI_API_KEY=sua-chave-gemini-aqui
 ```
 
-Em seguida, navegue até a pasta do projeto desejado (`chat`, `navi`, `trip-canvas`, `recipe-plan`, `suporte-pg` ou `agendamento-ia`) e execute:
+Em seguida, navegue até a pasta do projeto desejado (`26-chat`, `27-navi`, `28-trip-canvas`, `29-recipe-plan`, `30-suporte-pg` ou `31-agendamento-ia`) e execute:
 ```bash
 ./gradlew bootRun
 ```

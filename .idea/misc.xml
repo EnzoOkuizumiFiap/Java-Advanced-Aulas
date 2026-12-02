@@ -1,27 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="FrameworkDetectionExcludesConfiguration">
+    <file type="web" url="file://$PROJECT_DIR$/16-spy" />
+    <file type="web" url="file://$PROJECT_DIR$/17-mypass" />
+    <file type="web" url="file://$PROJECT_DIR$/18-fiap-movies" />
+    <file type="web" url="file://$PROJECT_DIR$/19-car-sale" />
+    <file type="web" url="file://$PROJECT_DIR$/20-weather-planner" />
+    <file type="web" url="file://$PROJECT_DIR$/21-cripto-planner" />
+    <file type="web" url="file://$PROJECT_DIR$/22-board-vault" />
+    <file type="web" url="file://$PROJECT_DIR$/23-ticket-system/payment-service" />
+    <file type="web" url="file://$PROJECT_DIR$/23-ticket-system/service-descover" />
+    <file type="web" url="file://$PROJECT_DIR$/23-ticket-system/ticket-service" />
+    <file type="web" url="file://$PROJECT_DIR$/24-paredao/vote-aggregator" />
+    <file type="web" url="file://$PROJECT_DIR$/24-paredao/voting-gateway" />
+    <file type="web" url="file://$PROJECT_DIR$/25-space-mining/command-service" />
+    <file type="web" url="file://$PROJECT_DIR$/25-space-mining/eureka-server" />
+    <file type="web" url="file://$PROJECT_DIR$/25-space-mining/mining-service" />
+    <file type="web" url="file://$PROJECT_DIR$/25-space-mining/validator-service" />
+    <file type="web" url="file://$PROJECT_DIR$/26-chat" />
+    <file type="web" url="file://$PROJECT_DIR$/27-navi" />
+    <file type="web" url="file://$PROJECT_DIR$/28-trip-canvas" />
+    <file type="web" url="file://$PROJECT_DIR$/29-recipe-plan" />
+    <file type="web" url="file://$PROJECT_DIR$/30-suporte-pg" />
+    <file type="web" url="file://$PROJECT_DIR$/31-agendamento-ia" />
+  </component>
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/music/pom.xml" />
-        <option value="$PROJECT_DIR$/termo/pom.xml" />
-        <option value="$PROJECT_DIR$/heroes/pom.xml" />
-        <option value="$PROJECT_DIR$/movies/pom.xml" />
-        <option value="$PROJECT_DIR$/dragons/pom.xml" />
-        <option value="$PROJECT_DIR$/services/pom.xml" />
-        <option value="$PROJECT_DIR$/vinteeum/pom.xml" />
-        <option value="$PROJECT_DIR$/character/pom.xml" />
-        <option value="$PROJECT_DIR$/cervejaria/pom.xml" />
-        <option value="$PROJECT_DIR$/e-commerce/pom.xml" />
-        <option value="$PROJECT_DIR$/game-finder/pom.xml" />
-        <option value="$PROJECT_DIR$/expense-tracker/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime 1/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime 2/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime 3/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime-2/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime-1/pom.xml" />
-        <option value="$PROJECT_DIR$/projeto-anime-3/pom.xml" />
+        <option value="$PROJECT_DIR$/09-music/pom.xml" />
+        <option value="$PROJECT_DIR$/11-termo/pom.xml" />
+        <option value="$PROJECT_DIR$/03-heroes/pom.xml" />
+        <option value="$PROJECT_DIR$/02-movies/pom.xml" />
+        <option value="$PROJECT_DIR$/04-dragons/pom.xml" />
+        <option value="$PROJECT_DIR$/13-services/pom.xml" />
+        <option value="$PROJECT_DIR$/01-vinteeum/pom.xml" />
+        <option value="$PROJECT_DIR$/08-character/pom.xml" />
+        <option value="$PROJECT_DIR$/12-cervejaria/pom.xml" />
+        <option value="$PROJECT_DIR$/07-e-commerce/pom.xml" />
+        <option value="$PROJECT_DIR$/14-game-finder/pom.xml" />
+        <option value="$PROJECT_DIR$/05-expense-tracker/pom.xml" />
+        <option value="$PROJECT_DIR$/10-projeto-anime-2/pom.xml" />
+        <option value="$PROJECT_DIR$/06-projeto-anime-1/pom.xml" />
+        <option value="$PROJECT_DIR$/15-projeto-anime-3/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

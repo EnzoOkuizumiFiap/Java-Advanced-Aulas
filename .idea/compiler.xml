@@ -2,42 +2,36 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="movies" />
-        <module name="vinteeum" />
-        <module name="game-finder" />
-        <module name="services" />
+        <module name="14-game-finder" />
+        <module name="01-vinteeum" />
+        <module name="13-services" />
+        <module name="02-movies" />
       </profile>
-      <profile name="Gradle Imported" enabled="true">
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.42/8365263844ebb62398e0dc33057ba10ba472d3b8/lombok-1.18.42.jar" />
-        </processorPath>
-        <module name="agendamento-ia.main" />
-      </profile>
-      <profile name="Annotation profile for heroes" enabled="true">
+      <profile name="Annotation profile for expense-tracker" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
         </processorPath>
-        <module name="heroes" />
-        <module name="expense-tracker" />
-        <module name="dragons" />
+        <module name="04-dragons" />
+        <module name="05-expense-tracker" />
+        <module name="03-heroes" />
       </profile>
-      <profile name="Annotation profile for termo" enabled="true">
+      <profile name="Annotation profile for cervejaria" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
         </processorPath>
-        <module name="cervejaria" />
-        <module name="termo" />
+        <module name="11-termo" />
+        <module name="12-cervejaria" />
       </profile>
       <profile name="Annotation profile for projeto-anime 3" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -46,22 +40,133 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.44/lombok-1.18.44.jar" />
         </processorPath>
-        <module name="projeto-anime-2" />
-        <module name="projeto-anime-1" />
-        <module name="e-commerce" />
-        <module name="character" />
-        <module name="music" />
-        <module name="projeto-anime-3" />
+        <module name="10-projeto-anime-2" />
+        <module name="07-e-commerce" />
+        <module name="15-projeto-anime-3" />
+        <module name="09-music" />
+        <module name="06-projeto-anime-1" />
+        <module name="08-character" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.42/8365263844ebb62398e0dc33057ba10ba472d3b8/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="31-agendamento-ia.main" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="agendamento-ia" target="17" />
+      <module name="agendamento-ia.main" target="17" />
+      <module name="agendamento-ia.test" target="17" />
       <module name="animes" target="17" />
       <module name="animes (1)" target="17" />
       <module name="animes (2)" target="17" />
+      <module name="board-vault" target="17" />
+      <module name="board-vault.main" target="17" />
+      <module name="board-vault.test" target="17" />
+      <module name="br.com.fiap.cripto-planner" target="17" />
+      <module name="br.com.fiap.cripto-planner.main" target="17" />
+      <module name="br.com.fiap.cripto-planner.test" target="17" />
+      <module name="br.com.fiap.fiap-movies" target="17" />
+      <module name="br.com.fiap.fiap-movies.main" target="17" />
+      <module name="br.com.fiap.fiap-movies.test" target="17" />
+      <module name="br.com.fiap.voting-gateway" target="17" />
+      <module name="br.com.fiap.voting-gateway.main" target="17" />
+      <module name="br.com.fiap.voting-gateway.test" target="17" />
+      <module name="br.com.fiap.weather-planner" target="17" />
+      <module name="br.com.fiap.weather-planner.main" target="17" />
+      <module name="br.com.fiap.weather-planner.test" target="17" />
+      <module name="car-sale" target="17" />
+      <module name="car-sale.main" target="17" />
+      <module name="car-sale.test" target="17" />
+      <module name="chat" target="25" />
+      <module name="chat.main" target="25" />
+      <module name="chat.test" target="25" />
+      <module name="cripto-planner" target="17" />
+      <module name="cripto-planner.main" target="17" />
+      <module name="cripto-planner.test" target="17" />
+      <module name="fiap-movies" target="17" />
+      <module name="fiap-movies.main" target="17" />
+      <module name="fiap-movies.test" target="17" />
+      <module name="mypass" target="17" />
+      <module name="mypass.main" target="17" />
+      <module name="mypass.test" target="17" />
+      <module name="navi" target="25" />
+      <module name="navi.main" target="25" />
+      <module name="navi.test" target="25" />
+      <module name="recipe-plan" target="17" />
+      <module name="recipe-plan.main" target="17" />
+      <module name="recipe-plan.test" target="17" />
+      <module name="spy" target="17" />
+      <module name="spy.main" target="17" />
+      <module name="spy.test" target="17" />
+      <module name="suporte-pg" target="25" />
+      <module name="suporte-pg.main" target="25" />
+      <module name="suporte-pg.test" target="25" />
+      <module name="trip-canvas" target="25" />
+      <module name="trip-canvas.main" target="25" />
+      <module name="trip-canvas.test" target="25" />
+      <module name="weather-planner" target="17" />
+      <module name="weather-planner.main" target="17" />
+      <module name="weather-planner.test" target="17" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="02-movies" options="-parameters" />
+      <module name="03-heroes" options="-parameters" />
+      <module name="04-dragons" options="-parameters" />
+      <module name="05-expense-tracker" options="-parameters" />
+      <module name="06-projeto-anime-1" options="-parameters" />
+      <module name="07-e-commerce" options="-parameters" />
+      <module name="08-character" options="-parameters" />
+      <module name="09-music" options="-parameters" />
+      <module name="10-projeto-anime-2" options="-parameters" />
+      <module name="11-termo" options="-parameters" />
+      <module name="12-cervejaria" options="-parameters" />
+      <module name="13-services" options="-parameters" />
+      <module name="14-game-finder" options="-parameters" />
+      <module name="15-projeto-anime-3" options="-parameters" />
+      <module name="16-spy" options="-parameters" />
+      <module name="16-spy.main" options="-parameters" />
+      <module name="16-spy.test" options="-parameters" />
+      <module name="17-mypass" options="-parameters" />
+      <module name="17-mypass.main" options="-parameters" />
+      <module name="17-mypass.test" options="-parameters" />
+      <module name="18-fiap-movies" options="-parameters" />
+      <module name="18-fiap-movies.main" options="-parameters" />
+      <module name="18-fiap-movies.test" options="-parameters" />
+      <module name="19-car-sale" options="-parameters" />
+      <module name="19-car-sale.main" options="-parameters" />
+      <module name="19-car-sale.test" options="-parameters" />
+      <module name="20-weather-planner" options="-parameters" />
+      <module name="20-weather-planner.main" options="-parameters" />
+      <module name="20-weather-planner.test" options="-parameters" />
+      <module name="21-cripto-planner" options="-parameters" />
+      <module name="21-cripto-planner.main" options="-parameters" />
+      <module name="21-cripto-planner.test" options="-parameters" />
+      <module name="22-board-vault" options="-parameters" />
+      <module name="22-board-vault.main" options="-parameters" />
+      <module name="22-board-vault.test" options="-parameters" />
+      <module name="26-chat" options="-parameters" />
+      <module name="26-chat.main" options="-parameters" />
+      <module name="26-chat.test" options="-parameters" />
+      <module name="27-navi" options="-parameters" />
+      <module name="27-navi.main" options="-parameters" />
+      <module name="27-navi.test" options="-parameters" />
+      <module name="28-trip-canvas" options="-parameters" />
+      <module name="28-trip-canvas.main" options="-parameters" />
+      <module name="28-trip-canvas.test" options="-parameters" />
+      <module name="29-recipe-plan" options="-parameters" />
+      <module name="29-recipe-plan.main" options="-parameters" />
+      <module name="29-recipe-plan.test" options="-parameters" />
+      <module name="30-suporte-pg" options="-parameters" />
+      <module name="30-suporte-pg.main" options="-parameters" />
+      <module name="30-suporte-pg.test" options="-parameters" />
+      <module name="31-agendamento-ia" options="-parameters" />
+      <module name="31-agendamento-ia.main" options="-parameters" />
+      <module name="31-agendamento-ia.test" options="-parameters" />
       <module name="agendamento-ia" options="-parameters" />
       <module name="agendamento-ia.main" options="-parameters" />
       <module name="agendamento-ia.test" options="-parameters" />
@@ -71,11 +176,21 @@
       <module name="board-vault" options="-parameters" />
       <module name="board-vault.main" options="-parameters" />
       <module name="board-vault.test" options="-parameters" />
+      <module name="br.com.fiap.cripto-planner" options="-parameters" />
+      <module name="br.com.fiap.cripto-planner.main" options="-parameters" />
+      <module name="br.com.fiap.cripto-planner.test" options="-parameters" />
+      <module name="br.com.fiap.fiap-movies" options="-parameters" />
+      <module name="br.com.fiap.fiap-movies.main" options="-parameters" />
+      <module name="br.com.fiap.fiap-movies.test" options="-parameters" />
+      <module name="br.com.fiap.voting-gateway" options="-parameters" />
+      <module name="br.com.fiap.voting-gateway.main" options="-parameters" />
+      <module name="br.com.fiap.voting-gateway.test" options="-parameters" />
+      <module name="br.com.fiap.weather-planner" options="-parameters" />
+      <module name="br.com.fiap.weather-planner.main" options="-parameters" />
+      <module name="br.com.fiap.weather-planner.test" options="-parameters" />
       <module name="car-sale" options="-parameters" />
       <module name="car-sale.main" options="-parameters" />
       <module name="car-sale.test" options="-parameters" />
-      <module name="cervejaria" options="-parameters" />
-      <module name="character" options="-parameters" />
       <module name="chat" options="-parameters" />
       <module name="chat.main" options="-parameters" />
       <module name="chat.test" options="-parameters" />
@@ -85,22 +200,15 @@
       <module name="cripto-planner" options="-parameters" />
       <module name="cripto-planner.main" options="-parameters" />
       <module name="cripto-planner.test" options="-parameters" />
-      <module name="dragons" options="-parameters" />
-      <module name="e-commerce" options="-parameters" />
       <module name="eureka-server" options="-parameters" />
       <module name="eureka-server.main" options="-parameters" />
       <module name="eureka-server.test" options="-parameters" />
-      <module name="expense-tracker" options="-parameters" />
       <module name="fiap-movies" options="-parameters" />
       <module name="fiap-movies.main" options="-parameters" />
       <module name="fiap-movies.test" options="-parameters" />
-      <module name="game-finder" options="-parameters" />
-      <module name="heroes" options="-parameters" />
       <module name="mining-service" options="-parameters" />
       <module name="mining-service.main" options="-parameters" />
       <module name="mining-service.test" options="-parameters" />
-      <module name="movies" options="-parameters" />
-      <module name="music" options="-parameters" />
       <module name="mypass" options="-parameters" />
       <module name="mypass.main" options="-parameters" />
       <module name="mypass.test" options="-parameters" />
@@ -110,23 +218,18 @@
       <module name="payment-service" options="-parameters" />
       <module name="payment-service.main" options="-parameters" />
       <module name="payment-service.test" options="-parameters" />
-      <module name="projeto-anime-1" options="-parameters" />
-      <module name="projeto-anime-2" options="-parameters" />
-      <module name="projeto-anime-3" options="-parameters" />
       <module name="recipe-plan" options="-parameters" />
       <module name="recipe-plan.main" options="-parameters" />
       <module name="recipe-plan.test" options="-parameters" />
       <module name="service-descover" options="-parameters" />
       <module name="service-descover.main" options="-parameters" />
       <module name="service-descover.test" options="-parameters" />
-      <module name="services" options="-parameters" />
       <module name="spy" options="-parameters" />
       <module name="spy.main" options="-parameters" />
       <module name="spy.test" options="-parameters" />
       <module name="suporte-pg" options="-parameters" />
       <module name="suporte-pg.main" options="-parameters" />
       <module name="suporte-pg.test" options="-parameters" />
-      <module name="termo" options="-parameters" />
       <module name="ticket-service" options="-parameters" />
       <module name="ticket-service.main" options="-parameters" />
       <module name="ticket-service.test" options="-parameters" />
